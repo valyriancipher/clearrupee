@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="cuelinks-verification" content="VERIFY-CL-ZBAU6ZW0">
+  <meta name="google-adsense-account" content="ca-pub-1055293481037434" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1055293481037434" crossorigin="anonymous"></script>
+  <meta name="google-site-verification" content="jSpoZsUI3db75m3_UI6K9WshAxmVWZg5zfSP84xsdng" />
+  <title>ClearRupee — Honest India Money &amp; Tech Calculators (Dec 2026)</title>
+  <meta name="description" content="Free, zero-BS everyday tools for India: No-Cost EMI hidden GST trap checker, Jio/Airtel/Vi/BSNL recharge ₹/day finder, EV vs Petrol real-cost calculator, and honest phone &amp; laptop picker." />
+  <meta property="og:title" content="ClearRupee — Honest India Money &amp; Tech Calculators" />
+  <meta property="og:description" content="Check hidden No-Cost EMI GST fees, compare Jio/Airtel/Vi/BSNL plans by ₹/day, calculate real EV vs Petrol break-even, and pick phones or laptops without sponsored hype." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://valyriancipher.github.io/clearrupee/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ClearRupee",
+    "url": "https://valyriancipher.github.io/clearrupee/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "description": "Free India everyday calculators: No-Cost EMI GST trap checker, prepaid recharge truth finder, EV vs Petrol real-cost calculator, and unbiased phone & laptop picker."
+  }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .studio-nav { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    input[type="range"] { accent-color: #111110; }
+    .dark input[type="range"] { accent-color: #f5f5f4; }
+    .tab-pill-active { background-color: #111110; color: #ffffff; }
+    .dark .tab-pill-active { background-color: #ffffff; color: #111110; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+</head>
+<body class="bg-[#FAFAF9] text-stone-900 dark:bg-[#111110] dark:text-stone-100 antialiased min-h-screen flex flex-col">
+
+  <!-- Sticky Top Bar -->
+  <header class="sticky top-0 z-40 studio-nav bg-[#FAFAF9]/92 dark:bg-[#111110]/92 border-b border-stone-200 dark:border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <a href="#emi" id="brandHome" class="flex items-center gap-2.5 font-extrabold tracking-tight text-stone-900 dark:text-white shrink-0">
+        <svg class="w-7 h-7 shrink-0 drop-shadow-[0_2px_8px_rgba(30,215,96,0.45)]" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="vcCRG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#61f585"/><stop offset="100%" stop-color="#14b852"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#vcCRG)"/><path d="M21 25L32 42L43 25" fill="none" stroke="#051a0d" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="21" r="3.2" fill="#051a0d"/></svg>
+        <span class="text-sm sm:text-base">ClearRupee</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-1 text-xs font-semibold overflow-x-auto no-scrollbar" aria-label="Main tools">
+        <button type="button" data-tool="emi" class="nav-tool-btn shrink-0 px-2.5 py-1.5 rounded-lg transition">EMI Trap</button>
+        <button type="button" data-tool="recharge" class="nav-tool-btn shrink-0 px-2.5 py-1.5 rounded-lg transition">SIM Plans</button>
+        <button type="button" data-tool="ev" class="nav-tool-btn shrink-0 px-2.5 py-1.5 rounded-lg transition">EV vs Petrol</button>
+        <button type="button" data-tool="picker" class="nav-tool-btn shrink-0 px-2.5 py-1.5 rounded-lg transition">Phone &amp; Laptop</button>
+        <button type="button" data-tool="books" class="nav-tool-btn shrink-0 px-2.5 py-1.5 rounded-lg transition">Board Books</button>
+        <button type="button" data-tool="picks" class="nav-tool-btn shrink-0 px-2.5 py-1.5 rounded-lg transition">My Picks</button>
+        <a href="ac-bill-calculator.html" class="shrink-0 px-2.5 py-1.5 rounded-lg text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition">AC Bill</a>
+        <a href="gold-bill-calculator.html" class="shrink-0 px-2.5 py-1.5 rounded-lg text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition">Gold GST</a>
+        <a href="salary-calculator.html" class="shrink-0 px-2.5 py-1.5 rounded-lg text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition">In-Hand Salary</a>
+        <a href="https://valyriancipher.github.io/calc/" target="_blank" rel="noopener noreferrer" class="shrink-0 px-2.5 py-1.5 rounded-lg text-stone-700 dark:text-stone-200 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">Calculator ↗</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://www.buymeacoffee.com/valyriancipher" target="_blank" rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-400 hover:bg-amber-300 text-stone-950 transition">
+          Buy Me a Coffee
+        </a>
+        <button id="shareToolBtn" type="button"
+          class="px-3 py-1.5 rounded-lg text-xs font-medium bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-300 hover:border-stone-400 transition">
+          Share Link
+        </button>
+        <button id="themeToggle" type="button"
+          class="px-3 py-1.5 rounded-lg text-xs font-medium bg-stone-200/75 hover:bg-stone-200 dark:bg-stone-800 dark:hover:bg-stone-700 text-stone-800 dark:text-stone-200 transition">
+          Dark
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile & Split-Screen Tool Switcher -->
+    <div class="lg:hidden border-t border-stone-200 dark:border-stone-800 px-3 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+      <button type="button" data-tool="emi" class="nav-tool-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">1. EMI Trap</button>
+      <button type="button" data-tool="recharge" class="nav-tool-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">2. SIM Plans</button>
+      <button type="button" data-tool="ev" class="nav-tool-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">3. EV vs Petrol</button>
+      <button type="button" data-tool="picker" class="nav-tool-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">4. Phone &amp; Laptop</button>
+      <button type="button" data-tool="books" class="nav-tool-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">5. Board Books</button>
+      <button type="button" data-tool="picks" class="nav-tool-btn shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold transition">6. My Picks</button>
+      <a href="ac-bill-calculator.html" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition">7. AC Bill</a>
+      <a href="gold-bill-calculator.html" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition">8. Gold GST</a>
+      <a href="salary-calculator.html" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition">9. In-Hand Salary</a>
+      <a href="https://valyriancipher.github.io/calc/" target="_blank" rel="noopener noreferrer" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold text-stone-700 dark:text-stone-200 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">Calculator ↗</a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-7 sm:py-9">
+
+    <!-- Compact Editorial Intro Strip -->
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 mb-7 border-b border-stone-200 dark:border-stone-800">
+      <div>
+        <p class="text-[11px] font-mono uppercase tracking-wider text-emerald-700 dark:text-emerald-400 font-semibold">India Consumer Truth Hub · Verified Dec 2026</p>
+        <h1 class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 dark:text-white">Real math before you spend.</h1>
+      </div>
+      <p class="text-xs text-stone-500 dark:text-stone-400 max-w-sm">No logins, no popups, no sponsored rankings. Nine tools built to expose hidden fees and help Indian students & families buy smarter.</p>
+    </div>
+
+    
+    <!-- Dedicated High-Search India Calculators Strip -->
+    <div class="mb-7 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="text-xs">
+        <span class="font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">New Standalone Calculators</span>
+        <span class="text-stone-500 dark:text-stone-400 ml-1.5">Dedicated India tools for AC bills, gold GST, and FY 2026-27 take-home salary:</span>
+      </div>
+      <div class="flex flex-wrap gap-2 text-xs font-bold shrink-0">
+        <a href="ac-bill-calculator.html" class="px-3 py-1.5 rounded-lg bg-stone-100 dark:bg-stone-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-stone-800 dark:text-stone-200 transition">AC Bill &amp; 5-Star Payback →</a>
+        <a href="gold-bill-calculator.html" class="px-3 py-1.5 rounded-lg bg-stone-100 dark:bg-stone-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-stone-800 dark:text-stone-200 transition">Gold Making + GST →</a>
+        <a href="salary-calculator.html" class="px-3 py-1.5 rounded-lg bg-stone-100 dark:bg-stone-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-stone-800 dark:text-stone-200 transition">CTC to In-Hand Salary →</a>
+      </div>
+    </div>
+
+    <!-- ==================== TOOL 1: NO-COST EMI TRAP CHECKER ==================== -->
+    <section id="panel-emi" class="tool-panel space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold tracking-tight text-stone-900 dark:text-white">No-Cost EMI &amp; Loan Trap Checker</h2>
+          <p class="text-xs text-stone-500 dark:text-stone-400 mt-0.5">Merchants discount the interest, but Indian banks still bill 18% GST on interest, processing fees + GST, and block card rewards.</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" data-emi-price="25000" class="emi-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-stone-400">₹25k Phone</button>
+          <button type="button" data-emi-price="60000" class="emi-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-stone-400">₹60k Phone</button>
+          <button type="button" data-emi-price="80000" class="emi-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-stone-400">₹80k Laptop</button>
+          <button type="button" data-emi-price="120000" class="emi-preset px-2.5 py-1 rounded-lg text-xs font-medium bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 hover:border-stone-400">₹1.2L Bike/Mac</button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <!-- Left Inputs -->
+        <div class="lg:col-span-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 space-y-4">
+          <div>
+            <div class="flex justify-between text-xs font-semibold mb-1.5">
+              <label for="emiPrice">Product Sticker Price (₹)</label>
+              <span id="emiPriceLabel" class="font-mono text-stone-900 dark:text-white">₹60,000</span>
+            </div>
+            <input id="emiPrice" type="number" min="3000" max="1000000" step="500" value="60000"
+              class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-sm font-mono font-semibold" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold mb-1.5">EMI Tenure (Months)</label>
+            <div class="grid grid-cols-6 gap-1.5" id="emiTenureGroup">
+              <button type="button" data-tenure="3" class="emi-tenure-btn py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">3M</button>
+              <button type="button" data-tenure="6" class="emi-tenure-btn py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700 tab-pill-active">6M</button>
+              <button type="button" data-tenure="9" class="emi-tenure-btn py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">9M</button>
+              <button type="button" data-tenure="12" class="emi-tenure-btn py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">12M</button>
+              <button type="button" data-tenure="18" class="emi-tenure-btn py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">18M</button>
+              <button type="button" data-tenure="24" class="emi-tenure-btn py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">24M</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs font-semibold mb-1">
+              <label for="emiRate">Bank EMI Interest Rate (% p.a.)</label>
+              <span id="emiRateLabel" class="font-mono">16%</span>
+            </div>
+            <input id="emiRate" type="range" min="10" max="24" step="0.5" value="16" class="w-full" />
+            <div class="flex justify-between text-[11px] text-stone-500 mt-0.5">
+              <span>12% Tier-1</span>
+              <span>16% HDFC/SBI/ICICI</span>
+              <span>18%+ Axis/Kotak</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="emiFee" class="block text-xs font-semibold mb-1">Processing Fee (₹)</label>
+              <input id="emiFee" type="number" min="0" max="10000" step="50" value="199"
+                class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-mono font-semibold" />
+              <p class="text-[10px] text-stone-500 mt-1">HDFC/SBI: ₹199–₹299 + 18% GST</p>
+            </div>
+            <div>
+              <label for="emiCashDiscount" class="block text-xs font-semibold mb-1">Lost Cash Discount (₹)</label>
+              <input id="emiCashDiscount" type="number" min="0" max="50000" step="250" value="1500"
+                class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-mono font-semibold" />
+              <p class="text-[10px] text-stone-500 mt-1">Instant card off only on full swipe</p>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs font-semibold mb-1">
+              <label for="emiCashback">Lost Card Reward / Cashback (%)</label>
+              <span id="emiCashbackLabel" class="font-mono">1.0%</span>
+            </div>
+            <input id="emiCashback" type="range" min="0" max="5" step="0.5" value="1" class="w-full" />
+            <p class="text-[11px] text-stone-500 mt-0.5">Most Indian banks block cashback/points on EMI conversions.</p>
+          </div>
+        </div>
+
+        <!-- Right Results -->
+        <div class="lg:col-span-7 space-y-4">
+          <!-- Verdict Banner -->
+          <div id="emiVerdictBox" class="rounded-2xl border p-5 bg-amber-50/70 dark:bg-amber-950/30 border-amber-200 dark:border-amber-900">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">True Extra Cost of "No-Cost" EMI</span>
+              <span id="emiEffApr" class="text-xs font-mono font-bold px-2.5 py-0.5 rounded-full bg-amber-200/70 dark:bg-amber-900/70 text-amber-900 dark:text-amber-200">Effective ~0% p.a.</span>
+            </div>
+            <div class="mt-2 flex flex-wrap items-baseline gap-3">
+              <span id="emiExtraTotal" class="text-3xl sm:text-4xl font-extrabold font-mono text-stone-900 dark:text-white">₹0</span>
+              <span id="emiExtraSub" class="text-xs text-stone-600 dark:text-stone-300">more than paying full cash/card upfront</span>
+            </div>
+            <p id="emiVerdictText" class="mt-2 text-xs text-stone-700 dark:text-stone-300 leading-relaxed"></p>
+          </div>
+
+          <!-- 4 Breakdown KPIs -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">18% GST on Interest</p>
+              <p id="emiGstInterest" class="mt-1 text-base font-extrabold font-mono">₹0</p>
+            </div>
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">Fee + 18% GST</p>
+              <p id="emiFeeTotal" class="mt-1 text-base font-extrabold font-mono">₹0</p>
+            </div>
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">Lost Discount + Points</p>
+              <p id="emiOppCost" class="mt-1 text-base font-extrabold font-mono">₹0</p>
+            </div>
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">Avg. Monthly Bill</p>
+              <p id="emiAvgMonthly" class="mt-1 text-base font-extrabold font-mono">₹0</p>
+            </div>
+          </div>
+
+          <!-- Comparison Chart -->
+          <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-stone-500">Total Outflow Comparison</h3>
+              <span id="emiStdDiff" class="text-xs font-medium text-stone-500"></span>
+            </div>
+            <div class="relative h-56">
+              <canvas id="emiChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Month-by-Month Schedule -->
+          <details class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 overflow-hidden">
+            <summary class="px-5 py-3.5 text-xs font-bold cursor-pointer select-none flex items-center justify-between hover:bg-stone-50 dark:hover:bg-stone-800/60">
+              <span>View Month-by-Month Credit Card Statement Schedule</span>
+              <span class="text-stone-400 font-normal">Click to expand</span>
+            </summary>
+            <div class="overflow-x-auto border-t border-stone-200 dark:border-stone-800">
+              <table class="w-full text-left text-xs font-mono">
+                <thead class="bg-stone-50 dark:bg-stone-950 text-stone-500 text-[11px]">
+                  <tr>
+                    <th class="px-4 py-2.5">Mo</th>
+                    <th class="px-4 py-2.5">Principal</th>
+                    <th class="px-4 py-2.5">Bank Interest</th>
+                    <th class="px-4 py-2.5">18% GST</th>
+                    <th class="px-4 py-2.5 text-right">Statement Bill</th>
+                  </tr>
+                </thead>
+                <tbody id="emiScheduleBody" class="divide-y divide-stone-100 dark:divide-stone-800"></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TOOL 2: SIM RECHARGE TRUTH FINDER ==================== -->
+    <section id="panel-recharge" class="tool-panel hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold tracking-tight text-stone-900 dark:text-white">SIM Recharge Truth Finder (Dec 2026)</h2>
+          <p class="text-xs text-stone-500 dark:text-stone-400 mt-0.5">Every major Jio, Airtel, Vi, and BSNL prepaid plan sorted by true <strong>₹/day cost</strong>—including hidden keep-SIM-active voice plans.</p>
+        </div>
+        <div class="text-xs font-mono px-3 py-1.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-900">
+          Tip: Secondary SIM on BSNL ₹797 saves ₹1,400+/yr vs monthly ₹199 packs
+        </div>
+      </div>
+
+      <!-- Filters Bar -->
+      <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4 sm:p-5 space-y-4">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">Operator</p>
+            <div class="flex flex-wrap gap-1.5" id="simOpGroup">
+              <button type="button" data-op="All" class="sim-op-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700 tab-pill-active">All</button>
+              <button type="button" data-op="Jio" class="sim-op-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">Jio</button>
+              <button type="button" data-op="Airtel" class="sim-op-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">Airtel</button>
+              <button type="button" data-op="Vi" class="sim-op-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">Vi</button>
+              <button type="button" data-op="BSNL" class="sim-op-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">BSNL</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">Usage Need</p>
+            <select id="simNeed" class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+              <option value="all">All Plans</option>
+              <option value="voice">Keep SIM Active / Voice Only</option>
+              <option value="mid">Daily Data (1–1.5 GB/day)</option>
+              <option value="5g">Heavy Data / Unlimited 5G (2+ GB/d)</option>
+            </select>
+          </div>
+
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">Validity Window</p>
+            <select id="simValidity" class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+              <option value="all">Any Validity</option>
+              <option value="short">Monthly (20–30 days)</option>
+              <option value="quarter">Quarterly (70–90 days)</option>
+              <option value="annual">Annual (300–365 days)</option>
+            </select>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">
+              <label for="simMaxPrice">Max Price</label>
+              <span id="simMaxPriceLabel" class="font-mono text-stone-900 dark:text-white">₹4,000</span>
+            </div>
+            <input id="simMaxPrice" type="range" min="150" max="4000" step="50" value="4000" class="w-full" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-stone-100 dark:border-stone-800">
+          <span id="simCountLabel" class="text-xs font-medium text-stone-500">Showing plans</span>
+          <div class="flex items-center gap-2">
+            <label for="simSort" class="text-xs text-stone-500">Sort by:</label>
+            <select id="simSort" class="px-2.5 py-1.5 rounded-lg bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+              <option value="perDay">Lowest ₹/Day (Best Value)</option>
+              <option value="priceAsc">Lowest Sticker Price</option>
+              <option value="daysDesc">Longest Validity</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plans Grid -->
+      <div id="simGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="simEmpty" class="hidden text-center py-10 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+        <p class="text-sm font-semibold">No plans match those filters.</p>
+        <button id="simResetBtn" type="button" class="mt-3 px-4 py-1.5 rounded-lg bg-stone-900 dark:bg-white text-white dark:text-stone-900 text-xs font-semibold">Reset Filters</button>
+      </div>
+      <p class="text-[11px] text-stone-500">Note: Prices reflect December 2026 Indian circle listings (Jio/Airtel/Vi/BSNL). Always confirm your specific telecom circle before recharging.</p>
+    </section>
+
+    <!-- ==================== TOOL 3: EV VS PETROL REAL-COST CALCULATOR ==================== -->
+    <section id="panel-ev" class="tool-panel hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold tracking-tight text-stone-900 dark:text-white">EV vs. Petrol Real-Cost Calculator</h2>
+          <p class="text-xs text-stone-500 dark:text-stone-400 mt-0.5">Uses real-world mileage/range (not inflated showroom claims), Dec 2026 Indian fuel prices, and optional battery replacement reserve.</p>
+        </div>
+        <div class="inline-flex rounded-xl bg-stone-200/70 dark:bg-stone-800 p-1 shrink-0">
+          <button type="button" data-evmode="scooter" class="ev-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold tab-pill-active">Scooters</button>
+          <button type="button" data-evmode="car" class="ev-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-bold text-stone-600 dark:text-stone-300">Cars</button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <!-- Left Controls -->
+        <div class="lg:col-span-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label for="evPetrolSelect" class="block text-xs font-semibold mb-1">Petrol Model</label>
+              <select id="evPetrolSelect" class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold"></select>
+            </div>
+            <div>
+              <label for="evElectricSelect" class="block text-xs font-semibold mb-1">Electric Model</label>
+              <select id="evElectricSelect" class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold"></select>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs font-semibold mb-1">
+              <label for="evDailyKm">Your Daily Riding / Driving</label>
+              <span id="evDailyKmLabel" class="font-mono text-stone-900 dark:text-white">30 km/day</span>
+            </div>
+            <input id="evDailyKm" type="range" min="5" max="150" step="5" value="30" class="w-full" />
+            <div class="flex justify-between text-[11px] text-stone-500 mt-0.5">
+              <span>5 km (short errands)</span>
+              <span>30 km (daily office)</span>
+              <span>150 km (heavy)</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="evCitySelect" class="block text-xs font-semibold mb-1">City Petrol Rate (Dec '26)</label>
+              <select id="evCitySelect" class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+                <option value="102.43">UP / Lucknow (₹102.43/L)</option>
+                <option value="102.12">New Delhi (₹102.12/L)</option>
+                <option value="111.21">Mumbai (₹111.21/L)</option>
+                <option value="110.93">Bengaluru (₹110.93/L)</option>
+                <option value="107.74">Chennai (₹107.74/L)</option>
+                <option value="113.51">Kolkata (₹113.51/L)</option>
+                <option value="115.73">Hyderabad (₹115.73/L)</option>
+              </select>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1">
+                <label for="evElecRate">Home Power (₹/unit)</label>
+                <span id="evElecRateLabel" class="font-mono">₹8/kWh</span>
+              </div>
+              <input id="evElecRate" type="range" min="4" max="15" step="0.5" value="8" class="w-full mt-2" />
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-xs font-semibold mb-1">
+              <label for="evYears">Ownership Horizon</label>
+              <span id="evYearsLabel" class="font-mono">5 Years</span>
+            </div>
+            <input id="evYears" type="range" min="1" max="8" step="1" value="5" class="w-full" />
+          </div>
+
+          <label class="flex items-start gap-2.5 p-3 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 cursor-pointer">
+            <input id="evBatteryReserve" type="checkbox" class="mt-0.5 rounded" />
+            <span class="text-xs text-stone-700 dark:text-stone-300">
+              <strong class="block text-stone-900 dark:text-white">Include Year-6 Battery Replacement Reserve</strong>
+              Adds ₹35,000 (scooter) or ₹2,50,000 (car) if ownership ≥ 6 years.
+            </span>
+          </label>
+        </div>
+
+        <!-- Right Outputs -->
+        <div class="lg:col-span-7 space-y-4">
+          <div id="evVerdictCard" class="rounded-2xl border p-5 bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-900">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="evWinnerBadge" class="text-xs font-bold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">Verdict</span>
+              <span id="evBreakevenPill" class="text-xs font-mono font-bold px-2.5 py-0.5 rounded-full bg-white/80 dark:bg-stone-900 text-stone-900 dark:text-white">Break-even: --</span>
+            </div>
+            <p id="evHeadline" class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 dark:text-white">--</p>
+            <p id="evSubtext" class="mt-1.5 text-xs text-stone-600 dark:text-stone-300"></p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">Petrol Running Cost</p>
+              <p id="evPetrolPerKm" class="mt-1 text-base font-extrabold font-mono">₹0/km</p>
+            </div>
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">EV Running Cost</p>
+              <p id="evElectricPerKm" class="mt-1 text-base font-extrabold font-mono text-emerald-700 dark:text-emerald-400">₹0/km</p>
+            </div>
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">Petrol Total Cost</p>
+              <p id="evPetrolTotal" class="mt-1 text-base font-extrabold font-mono">₹0</p>
+            </div>
+            <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+              <p class="text-[11px] text-stone-500">EV Total Cost</p>
+              <p id="evElectricTotal" class="mt-1 text-base font-extrabold font-mono">₹0</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-2">Cumulative Ownership Cost (Purchase + Fuel/Power + Service)</h3>
+            <div class="relative h-60">
+              <canvas id="evChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TOOL 4: ZERO-BS PHONE & LAPTOP PICKER ==================== -->
+    <section id="panel-picker" class="tool-panel hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold tracking-tight text-stone-900 dark:text-white">Zero-BS Phone &amp; Laptop Picker (Dec 2026)</h2>
+          <p class="text-xs text-stone-500 dark:text-stone-400 mt-0.5">Three taps to get 3 honest, non-sponsored picks with clear "Buy if" and "Skip if" trade-offs.</p>
+        </div>
+        <div class="inline-flex rounded-xl bg-stone-200/70 dark:bg-stone-800 p-1 shrink-0">
+          <button type="button" data-picktype="phone" class="pick-type-btn px-3.5 py-1.5 rounded-lg text-xs font-bold tab-pill-active">Smartphones</button>
+          <button type="button" data-picktype="laptop" class="pick-type-btn px-3.5 py-1.5 rounded-lg text-xs font-bold text-stone-600 dark:text-stone-300">Laptops (Under ₹50k)</button>
+        </div>
+      </div>
+
+      <!-- Picker Controls -->
+      <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 space-y-4">
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div id="pickBudgetWrap">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">1. Budget</p>
+            <div id="pickBudgetGroup" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">2. Top Priority</p>
+            <select id="pickPriority" class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+              <option value="overall">Best All-Rounder Value</option>
+              <option value="battery">Maximum Battery Life</option>
+              <option value="performance">Gaming / Heavy Performance</option>
+              <option value="camera">Camera / Display Quality</option>
+              <option value="clean">Clean UI / Reliability</option>
+            </select>
+          </div>
+
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">3. Must-Have Filter</p>
+            <div id="pickDealbreakers" class="flex flex-wrap gap-2 text-xs"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top 3 Results -->
+      <div id="pickResults" class="grid md:grid-cols-3 gap-4"></div>
+      <div id="pickEmpty" class="hidden text-center py-10 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+        <p class="text-sm font-semibold">No models match all strict must-haves in this budget.</p>
+        <button id="pickResetBtn" type="button" class="mt-3 px-4 py-1.5 rounded-lg bg-stone-900 dark:bg-white text-white dark:text-stone-900 text-xs font-semibold">Relax Filters</button>
+      </div>
+    </section>
+
+
+    <!-- ==================== TOOL 5: CBSE CLASS 10 & 12 BOARD BOOK PICKER ==================== -->
+    <section id="panel-books" class="tool-panel hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold tracking-tight text-stone-900 dark:text-white">CBSE Class 10 &amp; 12 Board Book Picker (2026–27 Exam)</h2>
+          <p class="text-xs text-stone-500 dark:text-stone-400 mt-0.5">Honest comparison of Oswaal, Educart, and Arihant 2027 Board Exam editions—pick the right sample papers without overbuying.</p>
+        </div>
+        <div class="inline-flex rounded-xl bg-stone-200/70 dark:bg-stone-800 p-1 shrink-0">
+          <button type="button" data-bclass="10" class="book-class-btn px-3.5 py-1.5 rounded-lg text-xs font-bold tab-pill-active">Class 10</button>
+          <button type="button" data-bclass="12" class="book-class-btn px-3.5 py-1.5 rounded-lg text-xs font-bold text-stone-600 dark:text-stone-300">Class 12</button>
+        </div>
+      </div>
+
+      <!-- Quick Publisher Cheat Sheet -->
+      <div class="grid sm:grid-cols-3 gap-3 text-xs">
+        <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+          <p class="font-bold text-stone-900 dark:text-white">Oswaal (SQP &amp; Question Banks)</p>
+          <p class="mt-1 text-stone-500 dark:text-stone-400">Best for CBSE marking-scheme answers, mind maps, and topper tips.</p>
+        </div>
+        <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+          <p class="font-bold text-stone-900 dark:text-white">Educart (SQP &amp; One-Shot)</p>
+          <p class="mt-1 text-stone-500 dark:text-stone-400">Best for exact CBSE difficulty sync, case-based questions, and OMR practice.</p>
+        </div>
+        <div class="rounded-xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-3.5">
+          <p class="font-bold text-stone-900 dark:text-white">Arihant (i-Succeed)</p>
+          <p class="mt-1 text-stone-500 dark:text-stone-400">Best for rapid revision sheets and extra timed mock-paper drills.</p>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4 sm:p-5 grid sm:grid-cols-2 gap-4">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">Publisher</p>
+          <div class="flex flex-wrap gap-1.5" id="bookPubGroup">
+            <button type="button" data-bpub="All" class="book-pub-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700 tab-pill-active">All</button>
+            <button type="button" data-bpub="Oswaal" class="book-pub-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">Oswaal</button>
+            <button type="button" data-bpub="Educart" class="book-pub-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">Educart</button>
+            <button type="button" data-bpub="Arihant" class="book-pub-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700">Arihant</button>
+          </div>
+        </div>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-2">Book Format</p>
+          <select id="bookTypeSelect" class="w-full px-3 py-2 rounded-xl bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+            <option value="all">All Formats</option>
+            <option value="sqp">Sample Question Papers (Single / Combined)</option>
+            <option value="combo">Full Subject Bundles (Set of 3–4 Books)</option>
+            <option value="qb">Question Banks &amp; Final Revision</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Book Cards Grid -->
+      <div id="bookGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="bookEmpty" class="hidden text-center py-10 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+        <p class="text-sm font-semibold">No books match those filters.</p>
+        <button id="bookResetBtn" type="button" class="mt-3 px-4 py-1.5 rounded-lg bg-stone-900 dark:bg-white text-white dark:text-stone-900 text-xs font-semibold">Show All</button>
+      </div>
+
+      <!-- Custom Subject Finder -->
+      <div class="rounded-2xl bg-stone-100/80 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex-1 grid sm:grid-cols-3 gap-3">
+          <div>
+            <label for="customBookClass" class="block text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-1">Class</label>
+            <select id="customBookClass" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+              <option value="Class 10">CBSE Class 10</option>
+              <option value="Class 12">CBSE Class 12</option>
+            </select>
+          </div>
+          <div>
+            <label for="customBookSubject" class="block text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-1">Subject</label>
+            <select id="customBookSubject" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+              <option value="Science">Science</option>
+              <option value="Social Science">Social Science (SST)</option>
+              <option value="Mathematics Standard">Maths Standard</option>
+              <option value="Mathematics Basic">Maths Basic</option>
+              <option value="English">English</option>
+              <option value="Hindi A">Hindi A / B</option>
+              <option value="Computer Applications">Computer Applications / IT</option>
+              <option value="Physics">Physics (Class 12)</option>
+              <option value="Chemistry">Chemistry (Class 12)</option>
+              <option value="Biology">Biology (Class 12)</option>
+              <option value="Accountancy">Accountancy (Class 12)</option>
+              <option value="Economics">Economics (Class 12)</option>
+            </select>
+          </div>
+          <div>
+            <label for="customBookPub" class="block text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-1">Publisher</label>
+            <select id="customBookPub" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-semibold">
+              <option value="Oswaal">Oswaal</option>
+              <option value="Educart">Educart</option>
+              <option value="Arihant i-Succeed">Arihant i-Succeed</option>
+            </select>
+          </div>
+        </div>
+        <a id="customBookLink" href="https://www.amazon.in/s?k=Oswaal+CBSE+Class+10+Science+Sample+Question+Papers+2027&tag=clearrupee-21" target="_blank" rel="noopener noreferrer"
+          class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold text-center shrink-0 transition">
+          Find Exact Book on Amazon ↗
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ==================== TOOL 6: MY PICKS (CURATED AMAZON.IN FINDS) ==================== -->
+    <section id="panel-picks" class="tool-panel hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold tracking-tight text-stone-900 dark:text-white">Curated Picks — Hand-Picked Amazon.in Finds</h2>
+          <p class="text-xs text-stone-500 dark:text-stone-400 mt-0.5">Hand-picked products curated by Valyriancipher. Every button opens Amazon.in directly at no extra cost to you.</p>
+        </div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 self-start sm:self-auto">
+          Verified Amazon.in Links
+        </span>
+      </div>
+
+      <!-- Category Filter Pills + Search -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div id="picksCategoryBar" class="flex flex-wrap gap-2"></div>
+        <div class="relative w-full md:w-64">
+          <input id="picksSearchInput" type="search" placeholder="Filter curated picks..."
+            class="w-full px-3.5 py-2 rounded-xl bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        </div>
+      </div>
+
+      <!-- Curated Picks Cards Grid -->
+      <div id="picksGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="picksEmpty" class="hidden text-center py-10 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800">
+        <p class="text-sm font-semibold">No curated items match that filter.</p>
+        <button id="picksResetBtn" type="button" class="mt-3 px-4 py-1.5 rounded-lg bg-stone-900 dark:bg-white text-white dark:text-stone-900 text-xs font-semibold">Show All Picks</button>
+      </div>
+
+      <!-- Universal Amazon.in Direct Search Bar -->
+      <div class="rounded-2xl bg-stone-100/80 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 flex flex-col sm:flex-row sm:items-end gap-3">
+        <div class="flex-1">
+          <label for="anyAmazonQuery" class="block text-[11px] font-bold uppercase tracking-wider text-stone-500 mb-1">Looking for something else on Amazon.in?</label>
+          <input id="anyAmazonQuery" type="text" placeholder="Type any product (e.g. Casio fx-991CW, boAt Airdopes, laptop stand)..."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-700 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        </div>
+        <a id="anyAmazonBtn" href="https://www.amazon.in/s?k=best+sellers+india&tag=clearrupee-21" target="_blank" rel="noopener noreferrer"
+          class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold text-center shrink-0 transition">
+          Search on Amazon.in ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- Official Indian Brand Stores (Auto-monetized via Cuelinks cId 345058) -->
+    <section class="mt-8 rounded-2xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+        <div>
+          <h2 class="text-sm font-bold text-stone-900 dark:text-stone-100">Official Brand Stores (Direct India Deals)</h2>
+          <p class="text-xs text-stone-500">Same official retail price — qualifying orders help keep ClearRupee 100% free.</p>
+        </div>
+        <a href="https://valyriancipher.github.io/picks/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline shrink-0">Open ValyrianPicks Store &#8599;</a>
+      </div>
+      <div class="flex flex-wrap gap-2 text-xs font-semibold">
+        <a href="https://www.lenovo.com/in/en/" target="_blank" rel="noopener noreferrer sponsored" class="px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">Lenovo India Laptops &#8599;</a>
+        <a href="https://www.oppo.com/in/" target="_blank" rel="noopener noreferrer sponsored" class="px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">OPPO 5G Phones &#8599;</a>
+        <a href="https://www.boat-lifestyle.com/" target="_blank" rel="noopener noreferrer sponsored" class="px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">boAt Audio &amp; Watches &#8599;</a>
+        <a href="https://www.gonoise.com/" target="_blank" rel="noopener noreferrer sponsored" class="px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">Noise Smartwatches &#8599;</a>
+        <a href="https://www.tatacliq.com/" target="_blank" rel="noopener noreferrer sponsored" class="px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">Tata CLiQ &#8599;</a>
+        <a href="https://www.nykaa.com/" target="_blank" rel="noopener noreferrer sponsored" class="px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">Nykaa &#8599;</a>
+        <a href="https://www.dyson.in/" target="_blank" rel="noopener noreferrer sponsored" class="px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">Dyson India &#8599;</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="border-t border-stone-200 dark:border-stone-800 py-6 mt-8 text-xs text-stone-500">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <span><strong>ClearRupee</strong> · <a href="https://valyriancipher.github.io" target="_blank" rel="noopener noreferrer" class="underline hover:text-stone-900 dark:hover:text-white">More Apps</a> · <a href="https://www.buymeacoffee.com/valyriancipher" target="_blank" rel="noopener noreferrer" class="underline font-semibold text-amber-700 dark:text-amber-400">Buy Me a Coffee ↗</a> · <a href="https://valyriancipher.github.io/clearrupee/about.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-stone-900 dark:hover:text-white">About</a> · <a href="https://valyriancipher.github.io/clearrupee/privacy.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-stone-900 dark:hover:text-white">Privacy</a> · <a href="https://valyriancipher.github.io/clearrupee/contact.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-stone-900 dark:hover:text-white">Contact</a></span>
+      <span>Data verified Dec 2026 · As an Amazon Associate I earn from qualifying purchases · Partner store links use Cuelinks affiliate tracking.</span>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-stone-900 dark:bg-white text-white dark:text-stone-900 text-xs font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-200"></div>
+
+  <script>
+    // =========================================================================
+    // MONETIZATION CONFIG: Paste your Amazon Associates tag here once approved
+    // Example: const AMAZON_AFFILIATE_TAG = "valyriancipher-21";
+    // =========================================================================
+    const AMAZON_AFFILIATE_TAG = "clearrupee-21";
+
+    function amazonBuyUrl(query) {
+      const base = "https://www.amazon.in/s?k=" + encodeURIComponent(query);
+      return AMAZON_AFFILIATE_TAG ? base + "&tag=" + encodeURIComponent(AMAZON_AFFILIATE_TAG) : base;
+    }
+    function flipkartBuyUrl(query) {
+      return "https://www.flipkart.com/search?q=" + encodeURIComponent(query);
+    }
+
+    const fmtINR = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
+    const fmtINRDec = (n) => "₹" + n.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+    // Toast helper
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("opacity-0");
+      el.classList.add("opacity-100");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove("opacity-100");
+        el.classList.add("opacity-0");
+      }, 2200);
+    }
+
+    // Tool Navigation state (declared before theme init)
+    const TOOLS = ["emi", "recharge", "ev", "picker", "books", "picks"];
+    let activeTool = "emi";
+    let appReady = false;
+
+    // Theme persistence
+    const themeToggle = document.getElementById("themeToggle");
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle("dark", isDark);
+      themeToggle.textContent = isDark ? "Light" : "Dark";
+      try { localStorage.setItem("clearrupee_theme", isDark ? "dark" : "light"); } catch (e) {}
+      if (appReady) {
+        if (activeTool === "emi") updateEmi();
+        if (activeTool === "ev") updateEv();
+      }
+    }
+    (function initTheme() {
+      let saved = null;
+      try { saved = localStorage.getItem("clearrupee_theme"); } catch (e) {}
+      applyTheme(saved === "dark");
+    })();
+    themeToggle.addEventListener("click", () => applyTheme(!document.documentElement.classList.contains("dark")));
+
+    function switchTool(tool, pushHash = true) {
+      if (!TOOLS.includes(tool)) tool = "emi";
+      activeTool = tool;
+      TOOLS.forEach(t => {
+        const panel = document.getElementById("panel-" + t);
+        if (panel) panel.classList.toggle("hidden", t !== tool);
+      });
+      document.querySelectorAll(".nav-tool-btn").forEach(btn => {
+        const on = btn.dataset.tool === tool;
+        btn.classList.toggle("tab-pill-active", on);
+        btn.classList.toggle("text-stone-600", !on);
+        btn.classList.toggle("dark:text-stone-400", !on);
+      });
+      if (pushHash) {
+        try { history.replaceState(null, "", "#" + tool); } catch (e) {}
+      }
+      if (tool === "emi") updateEmi();
+      if (tool === "ev") updateEv();
+    }
+
+    document.querySelectorAll(".nav-tool-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTool(btn.dataset.tool));
+    });
+    document.getElementById("brandHome").addEventListener("click", (e) => {
+      e.preventDefault();
+      switchTool("emi");
+    });
+
+    // Share Link
+    document.getElementById("shareToolBtn").addEventListener("click", () => {
+      const shareUrl = "https://valyriancipher.github.io/clearrupee/#" + activeTool;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(() => showToast("Link copied: " + shareUrl)).catch(() => fallbackCopy(shareUrl));
+      } else {
+        fallbackCopy(shareUrl);
+      }
+    });
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast("Link copied: " + text); } catch (e) { showToast("Copy failed"); }
+      document.body.removeChild(ta);
+    }
+
+    // =========================================================================
+    // TOOL 1: NO-COST EMI & LOAN TRAP CHECKER
+    // =========================================================================
+    let emiTenure = 6;
+    let emiChartInst = null;
+
+    const emiPriceEl = document.getElementById("emiPrice");
+    const emiRateEl = document.getElementById("emiRate");
+    const emiFeeEl = document.getElementById("emiFee");
+    const emiCashDiscountEl = document.getElementById("emiCashDiscount");
+    const emiCashbackEl = document.getElementById("emiCashback");
+
+    function updateEmi() {
+      const sticker = Math.max(1000, parseFloat(emiPriceEl.value) || 0);
+      const n = Math.max(1, emiTenure);
+      const annualRate = Math.max(0.1, parseFloat(emiRateEl.value) || 16);
+      const fee = Math.max(0, parseFloat(emiFeeEl.value) || 0);
+      const cashDisc = Math.max(0, parseFloat(emiCashDiscountEl.value) || 0);
+      const cashbackPct = Math.max(0, parseFloat(emiCashbackEl.value) || 0);
+
+      document.getElementById("emiPriceLabel").textContent = fmtINR(sticker);
+      document.getElementById("emiRateLabel").textContent = annualRate.toFixed(1).replace(".0", "") + "%";
+      document.getElementById("emiCashbackLabel").textContent = cashbackPct.toFixed(1) + "%";
+
+      const r = annualRate / 1200;
+      const pow = Math.pow(1 + r, n);
+
+      // No-Cost EMI: merchant discounts upfront so standard EMI on discounted principal P_nc equals sticker/n
+      const monthlyBase = sticker / n;
+      const pBooked = sticker * ((1 - Math.pow(1 + r, -n)) / (n * r));
+      const totalBankInterestNC = Math.max(0, sticker - pBooked);
+      const gstOnInterestNC = totalBankInterestNC * 0.18;
+      const feeWithGst = fee * 1.18;
+      const lostCashback = sticker * (cashbackPct / 100);
+      const oppCost = cashDisc + lostCashback;
+
+      const totalPaidOnCardNC = sticker + gstOnInterestNC + feeWithGst;
+      const totalExtraReal = gstOnInterestNC + feeWithGst + oppCost;
+      const cashTrueCost = Math.max(0, sticker - oppCost);
+
+      // Effective annualized borrowing cost approximation over avg balance (~(n+1)/24 years)
+      const avgTermYears = (n + 1) / 24;
+      const effApr = cashTrueCost > 0 ? (totalExtraReal / (cashTrueCost * avgTermYears)) * 100 : 0;
+
+      // Standard EMI (no merchant subsidy)
+      const stdMonthly = (sticker * r * pow) / (pow - 1);
+      const stdInterest = Math.max(0, stdMonthly * n - sticker);
+      const stdGstInterest = stdInterest * 0.18;
+      const stdTotalOutflow = sticker + stdInterest + stdGstInterest + feeWithGst;
+
+      document.getElementById("emiExtraTotal").textContent = "+" + fmtINR(totalExtraReal);
+      document.getElementById("emiEffApr").textContent = "True Cost ~" + effApr.toFixed(1) + "% p.a.";
+      document.getElementById("emiGstInterest").textContent = fmtINR(gstOnInterestNC);
+      document.getElementById("emiFeeTotal").textContent = fmtINR(feeWithGst);
+      document.getElementById("emiOppCost").textContent = fmtINR(oppCost);
+      document.getElementById("emiAvgMonthly").textContent = fmtINR(totalPaidOnCardNC / n) + "/mo";
+      document.getElementById("emiStdDiff").textContent = "Standard EMI costs " + fmtINR(stdTotalOutflow);
+
+      const vText = oppCost > 0
+        ? `Even though the merchant covers ${fmtINR(totalBankInterestNC)} in bank interest, you still pay ${fmtINR(gstOnInterestNC)} in 18% GST + ${fmtINR(feeWithGst)} processing fee and give up ${fmtINR(oppCost)} in cash discount/rewards.`
+        : `You pay ${fmtINR(gstOnInterestNC)} in 18% GST on the discounted interest plus ${fmtINR(feeWithGst)} in processing fee. Shorter tenures (3M–6M) keep this GST lowest.`;
+      document.getElementById("emiVerdictText").textContent = vText;
+
+      // Month-by-month statement table
+      let bal = pBooked;
+      let rows = "";
+      for (let m = 1; m <= n; m++) {
+        const interestM = bal * r;
+        const principalM = monthlyBase - interestM;
+        const gstM = interestM * 0.18;
+        const extraM = m === 1 ? feeWithGst : 0;
+        const billM = monthlyBase + gstM + extraM;
+        rows += `<tr>
+          <td class="px-4 py-2 font-semibold">M${m}${m === 1 && feeWithGst > 0 ? ' <span class="text-[10px] text-amber-600">+fee</span>' : ''}</td>
+          <td class="px-4 py-2">${fmtINRDec(principalM)}</td>
+          <td class="px-4 py-2">${fmtINRDec(interestM)}</td>
+          <td class="px-4 py-2 text-amber-700 dark:text-amber-400">${fmtINRDec(gstM)}</td>
+          <td class="px-4 py-2 text-right font-semibold">${fmtINRDec(billM)}</td>
+        </tr>`;
+        bal = Math.max(0, bal - principalM);
+      }
+      document.getElementById("emiScheduleBody").innerHTML = rows;
+
+      // Chart
+      const isDark = document.documentElement.classList.contains("dark");
+      const textCol = isDark ? "#d6d3d1" : "#44403c";
+      const gridCol = isDark ? "rgba(255,255,255,0.08)" : "rgba(0,0,0,0.06)";
+      const ctx = document.getElementById("emiChart");
+      if (emiChartInst) emiChartInst.destroy();
+      emiChartInst = new Chart(ctx, {
+        type: "bar",
+        data: {
+          labels: ["Full Swipe (Net)", "No-Cost EMI (Card Bill)", "Standard Bank EMI"],
+          datasets: [{
+            label: "Total Outflow (₹)",
+            data: [Math.round(cashTrueCost), Math.round(totalPaidOnCardNC), Math.round(stdTotalOutflow)],
+            backgroundColor: ["#047857", "#d97706", "#78716c"],
+            borderRadius: 8,
+            maxBarThickness: 56
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: {
+              beginAtZero: false,
+              ticks: { color: textCol, callback: (v) => "₹" + (v / 1000).toFixed(0) + "k" },
+              grid: { color: gridCol }
+            },
+            x: { ticks: { color: textCol, font: { size: 11 } }, grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    document.querySelectorAll(".emi-preset").forEach(btn => {
+      btn.addEventListener("click", () => {
+        emiPriceEl.value = btn.dataset.emiPrice;
+        updateEmi();
+      });
+    });
+    document.querySelectorAll(".emi-tenure-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        emiTenure = parseInt(btn.dataset.tenure, 10);
+        document.querySelectorAll(".emi-tenure-btn").forEach(b => b.classList.toggle("tab-pill-active", b === btn));
+        updateEmi();
+      });
+    });
+    [emiPriceEl, emiRateEl, emiFeeEl, emiCashDiscountEl, emiCashbackEl].forEach(el => {
+      el.addEventListener("input", updateEmi);
+    });
+
+    // =========================================================================
+    // TOOL 2: SIM RECHARGE TRUTH FINDER (Dec 2026 Verified Plans)
+    // =========================================================================
+    const SIM_PLANS = [
+      // Jio
+      { op: "Jio", price: 147, days: 22, data: "Voice Only", need: "voice", note: "Unlimited calls, SMS, zero mobile data" },
+      { op: "Jio", price: 189, days: 28, data: "2 GB Total", need: "voice", note: "Value pack · Unlimited calls + 300 SMS" },
+      { op: "Jio", price: 249, days: 28, data: "1 GB/day", need: "mid", note: "Unlimited calls + 100 SMS/day" },
+      { op: "Jio", price: 299, days: 28, data: "1.5 GB/day", need: "mid", note: "India's standard 4G daily pack" },
+      { op: "Jio", price: 349, days: 28, data: "2 GB/day + 5G", need: "5g", note: "Includes Unlimited True 5G data" },
+      { op: "Jio", price: 448, days: 84, data: "Voice Only", need: "voice", note: "84-day calling-only secondary SIM value" },
+      { op: "Jio", price: 799, days: 84, data: "1.5 GB/day", need: "mid", note: "Quarterly 1.5GB/day + calls" },
+      { op: "Jio", price: 859, days: 84, data: "2 GB/day + 5G", need: "5g", note: "Quarterly Unlimited True 5G pack" },
+      { op: "Jio", price: 899, days: 90, data: "2 GB/d + 20GB + 5G", need: "5g", note: "90 days + bonus 20GB + True 5G" },
+      { op: "Jio", price: 1748, days: 336, data: "Voice Only", need: "voice", note: "336 days calling + 3,600 SMS (zero data)" },
+      { op: "Jio", price: 3599, days: 365, data: "2.5 GB/day + 5G", need: "5g", note: "Full year + Unlimited True 5G + JioAICloud" },
+      // Airtel
+      { op: "Airtel", price: 185, days: 28, data: "Voice Only", need: "voice", note: "Cheapest Airtel 28-day calling-only pack" },
+      { op: "Airtel", price: 199, days: 28, data: "2 GB Total", need: "voice", note: "Entry bundle · Unlimited calls + 100 SMS/day" },
+      { op: "Airtel", price: 319, days: 30, data: "1.5 GB/day", need: "mid", note: "Full 30-day calendar validity" },
+      { op: "Airtel", price: 349, days: 28, data: "2 GB/day + 5G", need: "5g", note: "Includes Unlimited 5G Plus" },
+      { op: "Airtel", price: 399, days: 28, data: "Unlimited 4G+5G", need: "5g", note: "No daily cap + Unlimited 5G Plus" },
+      { op: "Airtel", price: 469, days: 84, data: "Voice Only", need: "voice", note: "84-day calling-only pack" },
+      { op: "Airtel", price: 979, days: 84, data: "2 GB/day + 5G", need: "5g", note: "84 days + 5G Plus + Xstream Play" },
+      { op: "Airtel", price: 1849, days: 365, data: "Voice Only", need: "voice", note: "Full 365-day voice-only SIM keeper" },
+      { op: "Airtel", price: 1999, days: 365, data: "24 GB Total", need: "voice", note: "365 days + 24GB bulk data + 100 SMS/day" },
+      { op: "Airtel", price: 3599, days: 365, data: "2 GB/day + 5G", need: "5g", note: "Full year + 5G Plus + Xstream" },
+      // Vi
+      { op: "Vi", price: 185, days: 28, data: "Voice Only", need: "voice", note: "28-day voice-only plan" },
+      { op: "Vi", price: 199, days: 28, data: "2 GB Total", need: "voice", note: "28 days + 2GB total + 300 SMS" },
+      { op: "Vi", price: 299, days: 28, data: "1 GB/day", need: "mid", note: "28 days + Vi Movies & TV" },
+      { op: "Vi", price: 349, days: 28, data: "1.5 GB/day", need: "mid", note: "Includes Binge All Night (12am–6am)" },
+      { op: "Vi", price: 470, days: 84, data: "Voice Only", need: "voice", note: "84-day calling-only pack" },
+      { op: "Vi", price: 859, days: 84, data: "1.5 GB/day", need: "mid", note: "84 days + Vi Movies & TV" },
+      { op: "Vi", price: 979, days: 84, data: "2 GB/day", need: "5g", note: "84 days + SonyLIV & ZEE5 bundle" },
+      { op: "Vi", price: 1849, days: 365, data: "Voice Only", need: "voice", note: "365 days calling + 3,600 SMS (zero data)" },
+      { op: "Vi", price: 3599, days: 365, data: "2 GB/day", need: "5g", note: "365 days + 2GB/day + calls" },
+      // BSNL
+      { op: "BSNL", price: 107, days: 20, data: "3 GB Total", need: "voice", note: "Ultra-low entry validity pack" },
+      { op: "BSNL", price: 172, days: 28, data: "Voice Only", need: "voice", note: "Cheapest full 28-day voice-only pack" },
+      { op: "BSNL", price: 219, days: 28, data: "2 GB/day", need: "5g", note: "Lowest-cost 2GB/day monthly pack" },
+      { op: "BSNL", price: 439, days: 80, data: "Voice Only", need: "voice", note: "80-day voice-only pack" },
+      { op: "BSNL", price: 485, days: 72, data: "2 GB/day", need: "5g", note: "72 days + 2GB/day + calls" },
+      { op: "BSNL", price: 797, days: 300, data: "2 GB/d (first 60d)", need: "voice", note: "Secondary SIM king: 300d incoming validity" },
+      { op: "BSNL", price: 1499, days: 300, data: "32 GB Total", need: "voice", note: "300 days + calls + 32GB bulk data" },
+      { op: "BSNL", price: 2399, days: 365, data: "2 GB/day", need: "5g", note: "Full year 2GB/day at ₹6.57/day" }
+    ];
+
+    let simOp = "All";
+    const simNeedEl = document.getElementById("simNeed");
+    const simValEl = document.getElementById("simValidity");
+    const simMaxEl = document.getElementById("simMaxPrice");
+    const simSortEl = document.getElementById("simSort");
+
+    function renderSimPlans() {
+      const maxP = parseInt(simMaxEl.value, 10);
+      document.getElementById("simMaxPriceLabel").textContent = fmtINR(maxP);
+      const need = simNeedEl.value;
+      const val = simValEl.value;
+      const sort = simSortEl.value;
+
+      let list = SIM_PLANS.filter(p => {
+        if (simOp !== "All" && p.op !== simOp) return false;
+        if (p.price > maxP) return false;
+        if (need !== "all" && p.need !== need) return false;
+        if (val === "short" && p.days > 35) return false;
+        if (val === "quarter" && (p.days < 60 || p.days > 100)) return false;
+        if (val === "annual" && p.days < 250) return false;
+        return true;
+      }).map(p => ({ ...p, perDay: p.price / p.days, annualEst: (p.price / p.days) * 365 }));
+
+      if (sort === "perDay") list.sort((a, b) => a.perDay - b.perDay);
+      if (sort === "priceAsc") list.sort((a, b) => a.price - b.price);
+      if (sort === "daysDesc") list.sort((a, b) => b.days - a.days);
+
+      document.getElementById("simCountLabel").textContent = `Showing ${list.length} verified plans`;
+      const grid = document.getElementById("simGrid");
+      const empty = document.getElementById("simEmpty");
+      if (!list.length) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+
+      const opBadge = {
+        Jio: "bg-blue-50 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300",
+        Airtel: "bg-red-50 text-red-800 dark:bg-red-950/60 dark:text-red-300",
+        Vi: "bg-amber-50 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300",
+        BSNL: "bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
+      };
+
+      grid.innerHTML = list.map((p, idx) => `
+        <div class="rounded-2xl bg-white dark:bg-stone-900 border ${idx === 0 && sort === 'perDay' ? 'border-emerald-500 ring-1 ring-emerald-500/30' : 'border-stone-200 dark:border-stone-800'} p-4 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${opBadge[p.op]}">${p.op}</span>
+              ${idx === 0 && sort === 'perDay' ? '<span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Lowest ₹/Day</span>' : `<span class="text-[11px] font-mono text-stone-400">${p.days} days</span>`}
+            </div>
+            <div class="mt-3 flex items-baseline justify-between">
+              <span class="text-2xl font-extrabold font-mono text-stone-900 dark:text-white">${fmtINR(p.price)}</span>
+              <span class="text-sm font-extrabold font-mono text-emerald-700 dark:text-emerald-400">₹${p.perDay.toFixed(2)}<span class="text-[11px] font-normal text-stone-500">/day</span></span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-stone-800 dark:text-stone-200">${p.data} · ${p.days} days</p>
+            <p class="mt-1 text-xs text-stone-500 dark:text-stone-400">${p.note}</p>
+          </div>
+          <div class="pt-2.5 border-t border-stone-100 dark:border-stone-800 flex items-center justify-between text-[11px] text-stone-500 font-mono">
+            <span>Est. yearly pace:</span>
+            <span class="font-bold text-stone-800 dark:text-stone-200">${fmtINR(p.annualEst)}/yr</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".sim-op-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        simOp = btn.dataset.op;
+        document.querySelectorAll(".sim-op-btn").forEach(b => b.classList.toggle("tab-pill-active", b === btn));
+        renderSimPlans();
+      });
+    });
+    [simNeedEl, simValEl, simMaxEl, simSortEl].forEach(el => el.addEventListener("input", renderSimPlans));
+    document.getElementById("simResetBtn").addEventListener("click", () => {
+      simOp = "All";
+      document.querySelectorAll(".sim-op-btn").forEach(b => b.classList.toggle("tab-pill-active", b.dataset.op === "All"));
+      simNeedEl.value = "all";
+      simValEl.value = "all";
+      simMaxEl.value = "4000";
+      simSortEl.value = "perDay";
+      renderSimPlans();
+    });
+
+    // =========================================================================
+    // TOOL 3: EV VS PETROL REAL-COST CALCULATOR
+    // =========================================================================
+    const VEHICLES = {
+      scooter: {
+        petrol: [
+          { name: "Honda Activa 6G (On-Road ~₹88.6k)", price: 88636, kmpl: 47, serviceYr: 2500 },
+          { name: "TVS Jupiter 110 (On-Road ~₹86.0k)", price: 86011, kmpl: 49, serviceYr: 2500 }
+        ],
+        ev: [
+          { name: "TVS iQube (On-Road ~₹1.21L)", price: 121346, kwh: 3.4, realRange: 110, serviceYr: 1200 },
+          { name: "Ather Rizta 3.7kWh (On-Road ~₹1.30L)", price: 130130, kwh: 3.7, realRange: 120, serviceYr: 1200 },
+          { name: "Bajaj Chetak (On-Road ~₹1.21L)", price: 121037, kwh: 3.2, realRange: 110, serviceYr: 1200 },
+          { name: "Ola S1 Pro (Est. On-Road ~₹1.48L)", price: 148000, kwh: 4.0, realRange: 145, serviceYr: 1200 },
+          { name: "Ola S1 X (On-Road ~₹92.0k)", price: 91999, kwh: 3.0, realRange: 115, serviceYr: 1200 }
+        ],
+        batteryReplaceCost: 35000
+      },
+      car: {
+        petrol: [
+          { name: "Maruti Swift ZXi+ AMT (On-Road ~₹10.01L)", price: 1001391, kmpl: 20, serviceYr: 6500 }
+        ],
+        ev: [
+          { name: "Tata Punch EV 40kWh (On-Road ~₹13.84L)", price: 1384386, kwh: 40, realRange: 290, serviceYr: 3500 }
+        ],
+        batteryReplaceCost: 250000
+      }
+    };
+
+    let evMode = "scooter";
+    let evChartInst = null;
+    const evPetrolSel = document.getElementById("evPetrolSelect");
+    const evElectricSel = document.getElementById("evElectricSelect");
+    const evDailyKmEl = document.getElementById("evDailyKm");
+    const evCitySel = document.getElementById("evCitySelect");
+    const evElecRateEl = document.getElementById("evElecRate");
+    const evYearsEl = document.getElementById("evYears");
+    const evBatteryEl = document.getElementById("evBatteryReserve");
+
+    function populateEvSelectors() {
+      const grp = VEHICLES[evMode];
+      evPetrolSel.innerHTML = grp.petrol.map((v, i) => `<option value="${i}">${v.name}</option>`).join("");
+      evElectricSel.innerHTML = grp.ev.map((v, i) => `<option value="${i}">${v.name}</option>`).join("");
+      updateEv();
+    }
+
+    function updateEv() {
+      const grp = VEHICLES[evMode];
+      const p = grp.petrol[parseInt(evPetrolSel.value, 10) || 0];
+      const e = grp.ev[parseInt(evElectricSel.value, 10) || 0];
+      const dailyKm = parseFloat(evDailyKmEl.value) || 30;
+      const petrolRate = parseFloat(evCitySel.value) || 102.43;
+      const elecRate = parseFloat(evElecRateEl.value) || 8;
+      const years = parseInt(evYearsEl.value, 10) || 5;
+      const includeBat = evBatteryEl.checked;
+
+      document.getElementById("evDailyKmLabel").textContent = dailyKm + " km/day";
+      document.getElementById("evElecRateLabel").textContent = "₹" + elecRate + "/kWh";
+      document.getElementById("evYearsLabel").textContent = years + (years === 1 ? " Year" : " Years");
+
+      // Include ~12% AC charging loss for realistic EV power draw
+      const petrolPerKm = petrolRate / p.kmpl;
+      const evPerKm = ((e.kwh * 1.12) * elecRate) / e.realRange;
+
+      const annualKm = dailyKm * 365;
+      const annualPetrolCost = annualKm * petrolPerKm + p.serviceYr;
+      const annualEvCost = annualKm * evPerKm + e.serviceYr;
+
+      const labels = [];
+      const petrolSeries = [];
+      const evSeries = [];
+      for (let y = 0; y <= years; y++) {
+        labels.push("Yr " + y);
+        const batAdd = (includeBat && y >= 6) ? grp.batteryReplaceCost : 0;
+        petrolSeries.push(Math.round(p.price + annualPetrolCost * y));
+        evSeries.push(Math.round(e.price + annualEvCost * y + batAdd));
+      }
+
+      const finalPetrol = petrolSeries[years];
+      const finalEv = evSeries[years];
+      const diff = finalPetrol - finalEv;
+
+      // Exact break-even month (before battery replacement)
+      const upfrontDiff = e.price - p.price;
+      const monthlySavings = (annualPetrolCost - annualEvCost) / 12;
+      let beText = "";
+      if (upfrontDiff <= 0) {
+        beText = "Day 1 (EV is cheaper upfront)";
+      } else if (monthlySavings <= 0) {
+        beText = "Never";
+      } else {
+        const beMonths = Math.ceil(upfrontDiff / monthlySavings);
+        beText = beMonths <= 120 ? `Break-even: Month ${beMonths} (${(beMonths / 12).toFixed(1)} yrs)` : "10+ years";
+      }
+
+      document.getElementById("evPetrolPerKm").textContent = "₹" + petrolPerKm.toFixed(2) + "/km";
+      document.getElementById("evElectricPerKm").textContent = "₹" + evPerKm.toFixed(2) + "/km";
+      document.getElementById("evPetrolTotal").textContent = fmtINR(finalPetrol);
+      document.getElementById("evElectricTotal").textContent = fmtINR(finalEv);
+      document.getElementById("evBreakevenPill").textContent = beText;
+
+      const card = document.getElementById("evVerdictCard");
+      const badge = document.getElementById("evWinnerBadge");
+      if (diff >= 0) {
+        card.className = "rounded-2xl border p-5 bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-900";
+        badge.className = "text-xs font-bold uppercase tracking-wider text-emerald-800 dark:text-emerald-300";
+        badge.textContent = "EV Wins Over " + years + " Years";
+        document.getElementById("evHeadline").textContent = "EV saves " + fmtINR(diff);
+        document.getElementById("evSubtext").textContent = `At ${dailyKm} km/day, you save ~${fmtINR(monthlySavings)}/month on running & service costs, recovering the ${fmtINR(Math.max(0, upfrontDiff))} higher purchase price.`;
+      } else {
+        card.className = "rounded-2xl border p-5 bg-amber-50/70 dark:bg-amber-950/30 border-amber-200 dark:border-amber-900";
+        badge.className = "text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300";
+        badge.textContent = "Petrol Wins Over " + years + " Years";
+        document.getElementById("evHeadline").textContent = "Petrol saves " + fmtINR(Math.abs(diff));
+        document.getElementById("evSubtext").textContent = `At ${dailyKm} km/day over ${years} years, your daily running isn't high enough to recover the upfront price gap${includeBat && years >= 6 ? ' plus battery replacement' : ''}.`;
+      }
+
+      const isDark = document.documentElement.classList.contains("dark");
+      const textCol = isDark ? "#d6d3d1" : "#44403c";
+      const gridCol = isDark ? "rgba(255,255,255,0.08)" : "rgba(0,0,0,0.06)";
+      const ctx = document.getElementById("evChart");
+      if (evChartInst) evChartInst.destroy();
+      evChartInst = new Chart(ctx, {
+        type: "line",
+        data: {
+          labels,
+          datasets: [
+            { label: "Petrol Total (₹)", data: petrolSeries, borderColor: "#d97706", backgroundColor: "rgba(217,119,6,0.1)", tension: 0.25, borderWidth: 2.5 },
+            { label: "EV Total (₹)", data: evSeries, borderColor: "#047857", backgroundColor: "rgba(4,120,87,0.1)", tension: 0.25, borderWidth: 2.5 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { labels: { color: textCol, font: { size: 11 } } } },
+          scales: {
+            y: {
+              ticks: { color: textCol, callback: (v) => "₹" + (v / 100000).toFixed(1) + "L" },
+              grid: { color: gridCol }
+            },
+            x: { ticks: { color: textCol, font: { size: 11 } }, grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    document.querySelectorAll(".ev-mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        evMode = btn.dataset.evmode;
+        document.querySelectorAll(".ev-mode-btn").forEach(b => {
+          const on = b === btn;
+          b.classList.toggle("tab-pill-active", on);
+          b.classList.toggle("text-stone-600", !on);
+          b.classList.toggle("dark:text-stone-300", !on);
+        });
+        populateEvSelectors();
+      });
+    });
+    [evPetrolSel, evElectricSel, evDailyKmEl, evCitySel, evElecRateEl, evYearsEl, evBatteryEl].forEach(el => {
+      el.addEventListener("input", updateEv);
+    });
+
+    // =========================================================================
+    // TOOL 4: ZERO-BS PHONE & LAPTOP PICKER (Dec 2026 Verified Models)
+    // =========================================================================
+    const PHONES = [
+      { name: "Samsung Galaxy F16 5G", price: 12499, bucket: "15k", specs: "Dimensity 6300 · 4GB/128GB · Super AMOLED · 5000mAh", amoled: true, fastCharge: false, scores: { overall: 78, battery: 78, performance: 70, camera: 76, clean: 86 }, buyIf: "You want a reliable Samsung Super AMOLED screen and long updates under ₹13k.", skipIf: "You play heavy games or want fast 45W+ charging (25W only)." },
+      { name: "realme P3x 5G", price: 12999, bucket: "15k", specs: "Dimensity 6400 · 6GB/128GB · 6000mAh · 45W", amoled: false, fastCharge: true, scores: { overall: 80, battery: 90, performance: 77, camera: 72, clean: 70 }, buyIf: "You want a huge 6000mAh battery + 45W charging on a tight ₹13k budget.", skipIf: "You want an AMOLED display or completely ad-free software." },
+      { name: "Moto G64 5G", price: 13999, bucket: "15k", specs: "Dimensity 7025 · 8GB/128GB · 6000mAh · 33W", amoled: false, fastCharge: false, scores: { overall: 85, battery: 91, performance: 81, camera: 79, clean: 92 }, buyIf: "You want 8GB RAM, 6000mAh battery, and near-stock Android under ₹14k.", skipIf: "You specifically want an AMOLED screen." },
+      { name: "POCO M7 Pro 5G", price: 14999, bucket: "15k", specs: "Dimensity 7025 Ultra · 6GB/128GB · AMOLED · 5110mAh · 45W", amoled: true, fastCharge: true, scores: { overall: 87, battery: 82, performance: 83, camera: 82, clean: 74 }, buyIf: "You want the best AMOLED display + 45W charging combo right at ₹15k.", skipIf: "You dislike uninstalling pre-loaded HyperOS apps." },
+      { name: "realme P3 5G", price: 15999, bucket: "20k", specs: "Snapdragon 6 Gen 4 · 6GB/128GB · AMOLED · 6000mAh · 45W", amoled: true, fastCharge: true, scores: { overall: 88, battery: 91, performance: 88, camera: 78, clean: 72 }, buyIf: "You want Snapdragon performance, 6000mAh battery, and AMOLED at ₹16k.", skipIf: "Camera zoom or stock Android is your #1 priority." },
+      { name: "Moto G86 Power", price: 17835, bucket: "20k", specs: "Dimensity 7400 · 8GB/128GB · P-OLED · 6720mAh · 33W", amoled: true, fastCharge: false, scores: { overall: 90, battery: 95, performance: 85, camera: 84, clean: 93 }, buyIf: "You want 2-day 6720mAh battery, P-OLED screen, and clean Moto UI under ₹18k.", skipIf: "You need ultra-fast 68W+ charging." },
+      { name: "Motorola Edge 50 Fusion", price: 18999, bucket: "20k", specs: "Snapdragon 7s Gen 2 · 8GB/128GB · P-OLED · 5000mAh · 68W", amoled: true, fastCharge: true, scores: { overall: 89, battery: 80, performance: 84, camera: 88, clean: 92 }, buyIf: "You want a sleek curved P-OLED, 68W charging, and clean UI under ₹19k.", skipIf: "You prefer flat screens or 6500mAh+ giant batteries." },
+      { name: "POCO X7 Pro", price: 25999, bucket: "30k", specs: "Dimensity 8400 Ultra · 12GB/256GB · 1.5K AMOLED · 6550mAh · 90W", amoled: true, fastCharge: true, scores: { overall: 94, battery: 92, performance: 98, camera: 80, clean: 75 }, buyIf: "You want flagship-level gaming speed, 12GB/256GB, and 90W charging under ₹26k.", skipIf: "Portrait zoom photography matters more to you than raw power." },
+      { name: "Motorola Edge 60 Fusion", price: 25999, bucket: "30k", specs: "Dimensity 7400 · 8GB/256GB · 1.5K pOLED · 5500mAh · 68W · IP68/69", amoled: true, fastCharge: true, scores: { overall: 91, battery: 84, performance: 85, camera: 90, clean: 92 }, buyIf: "You want 4K front+rear video, IP68/69 durability, and clean UI at ₹26k.", skipIf: "You want maximum gaming frame rates (get POCO X7 Pro instead)." },
+      { name: "Nothing Phone (3a)", price: 26999, bucket: "30k", specs: "8GB/256GB · 120Hz AMOLED · 2x Telephoto · Clean Nothing OS", amoled: true, fastCharge: true, scores: { overall: 92, battery: 83, performance: 84, camera: 93, clean: 98 }, buyIf: "You want zero bloatware, standout design, and a real 2x portrait camera.", skipIf: "You need a charger inside the box or heavy BGMI/Genshin performance." },
+      { name: "Redmi Note 17 5G", price: 28599, bucket: "30k", specs: "8GB/128GB · 6.99\" AMOLED · 8000mAh · 45W · 4yr OS updates", amoled: true, fastCharge: true, scores: { overall: 87, battery: 99, performance: 78, camera: 80, clean: 82 }, buyIf: "You want a massive 8000mAh battery and giant 6.99\" AMOLED for movies.", skipIf: "You prefer compact one-handed phones or flagship gaming speed." },
+      { name: "Nothing Phone (3a) Pro", price: 29999, bucket: "30k", specs: "8GB/128GB · 3x Periscope Zoom · 50MP Selfie · Nothing OS", amoled: true, fastCharge: true, scores: { overall: 91, battery: 83, performance: 84, camera: 97, clean: 98 }, buyIf: "You want the best 3x periscope zoom and selfie camera under ₹30k.", skipIf: "128GB base storage feels tight—Phone (3a) 256GB saves ₹3,000." }
+    ];
+
+    const LAPTOPS = [
+      { name: "MSI Modern 15 B12M", price: 36990, bucket: "40k", specs: "Intel i3-1215U · 8GB/512GB SSD · 15.6\" FHD IPS · 6.2hr battery", ram16: false, ips: true, scores: { overall: 80, battery: 75, performance: 74, camera: 78, clean: 82 }, buyIf: "You want a solid FHD IPS coding/study laptop well under ₹40k.", skipIf: "You run heavy multitasking without upgrading the 8GB RAM." },
+      { name: "Acer Aspire 3 A324-53", price: 40990, bucket: "45k", specs: "Intel Core i5-1334U · 16GB/1TB SSD · 14\" FHD · Under 1.5kg", ram16: true, ips: false, scores: { overall: 87, battery: 80, performance: 85, camera: 76, clean: 82 }, buyIf: "You're a student who wants a light 14\" laptop with 16GB RAM & huge 1TB SSD.", skipIf: "You do color-accurate photo/video editing (TFT display)." },
+      { name: "Acer Aspire 14 AI", price: 43999, bucket: "45k", specs: "Snapdragon X · 14\" WUXGA 120Hz · ~12–15hr real battery", ram16: false, ips: true, scores: { overall: 88, battery: 99, performance: 82, camera: 92, clean: 86 }, buyIf: "You want 12+ hours of real college/work battery and a crisp 120Hz screen.", skipIf: "You need legacy x86-only Windows apps or gaming." },
+      { name: "Lenovo ThinkBook 16 (Ryzen 5 7535HS)", price: 46990, bucket: "50k", specs: "Ryzen 5 7535HS (45W) · 16GB DDR5/512GB · 16\" WUXGA IPS · 9hr", ram16: true, ips: true, scores: { overall: 96, battery: 90, performance: 94, camera: 90, clean: 92 }, buyIf: "You want the best overall coding & work laptop under ₹50k (dual RAM/SSD slots).", skipIf: "A 16-inch screen feels too big for a small backpack." },
+      { name: "ASUS VivoBook 15 (i5-1235U)", price: 47990, bucket: "50k", specs: "Intel Core i5-1235U · 16GB/512GB SSD · 15.6\" FHD IPS · Iris Xe", ram16: true, ips: true, scores: { overall: 89, battery: 82, performance: 86, camera: 84, clean: 85 }, buyIf: "You want a dependable 16GB IPS Intel laptop with wide ASUS service reach.", skipIf: "You can grab the faster Ryzen HS ThinkBook 16 at the same price." },
+      { name: "HP Victus 15 (RX 6500M)", price: 48350, bucket: "50k", specs: "Ryzen 5 Hexa-Core · 8GB/512GB · Radeon RX 6500M 4GB GPU · IPS", ram16: false, ips: true, scores: { overall: 84, battery: 65, performance: 96, camera: 80, clean: 80 }, buyIf: "You specifically need a dedicated GPU for 1080p gaming or 3D/Blender under ₹50k.", skipIf: "You want lightweight portability or all-day battery life (upgrade RAM to 16GB later)." },
+      { name: "Lenovo ThinkPad E14", price: 49990, bucket: "50k", specs: "Ryzen 5 7530U · 8GB/512GB (upgradeable) · 14\" 100% sRGB · 8.5hr", ram16: false, ips: true, scores: { overall: 91, battery: 88, performance: 85, camera: 94, clean: 96 }, buyIf: "You want ThinkPad keyboard durability and a 100% sRGB color-accurate display.", skipIf: "You don't want to spend ₹2k later to add a second 8GB RAM stick." }
+    ];
+
+    let pickType = "phone";
+    let pickBudget = "all";
+    let pickFilters = { amoled: false, fastCharge: false, ram16: false, ips: false };
+    const pickPriorityEl = document.getElementById("pickPriority");
+
+    function renderPickerControls() {
+      const budgetGroup = document.getElementById("pickBudgetGroup");
+      const dealGroup = document.getElementById("pickDealbreakers");
+      if (pickType === "phone") {
+        const opts = [["all", "Any"], ["15k", "Under ₹15k"], ["20k", "₹15k–₹20k"], ["30k", "₹20k–₹30k"]];
+        budgetGroup.innerHTML = opts.map(([k, l]) => `<button type="button" data-pb="${k}" class="pick-budget-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700 ${pickBudget === k ? 'tab-pill-active' : ''}">${l}</button>`).join("");
+        dealGroup.innerHTML = `
+          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 cursor-pointer">
+            <input type="checkbox" id="chkAmoled" ${pickFilters.amoled ? 'checked' : ''} /> <span>AMOLED / OLED</span>
+          </label>
+          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 cursor-pointer">
+            <input type="checkbox" id="chkFast" ${pickFilters.fastCharge ? 'checked' : ''} /> <span>45W+ Fast Charge</span>
+          </label>`;
+        document.getElementById("chkAmoled").addEventListener("change", (e) => { pickFilters.amoled = e.target.checked; renderPickerResults(); });
+        document.getElementById("chkFast").addEventListener("change", (e) => { pickFilters.fastCharge = e.target.checked; renderPickerResults(); });
+      } else {
+        const opts = [["all", "All Under ₹50k"], ["40k", "Under ₹40k"], ["45k", "₹40k–₹45k"], ["50k", "₹45k–₹50k"]];
+        budgetGroup.innerHTML = opts.map(([k, l]) => `<button type="button" data-pb="${k}" class="pick-budget-btn px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-stone-200 dark:border-stone-700 ${pickBudget === k ? 'tab-pill-active' : ''}">${l}</button>`).join("");
+        dealGroup.innerHTML = `
+          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 cursor-pointer">
+            <input type="checkbox" id="chkRam16" ${pickFilters.ram16 ? 'checked' : ''} /> <span>16GB RAM Built-In</span>
+          </label>
+          <label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 cursor-pointer">
+            <input type="checkbox" id="chkIps" ${pickFilters.ips ? 'checked' : ''} /> <span>IPS / WUXGA Panel</span>
+          </label>`;
+        document.getElementById("chkRam16").addEventListener("change", (e) => { pickFilters.ram16 = e.target.checked; renderPickerResults(); });
+        document.getElementById("chkIps").addEventListener("change", (e) => { pickFilters.ips = e.target.checked; renderPickerResults(); });
+      }
+      document.querySelectorAll(".pick-budget-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          pickBudget = btn.dataset.pb;
+          renderPickerControls();
+          renderPickerResults();
+    renderPicksCategories();
+    renderCuratedPicks();
+    renderBooks();
+    updateCustomBookLink();
+        });
+      });
+    }
+
+    function renderPickerResults() {
+      const pri = pickPriorityEl.value;
+      const src = pickType === "phone" ? PHONES : LAPTOPS;
+      const filtered = src.filter(item => {
+        if (pickBudget !== "all" && item.bucket !== pickBudget) return false;
+        if (pickType === "phone") {
+          if (pickFilters.amoled && !item.amoled) return false;
+          if (pickFilters.fastCharge && !item.fastCharge) return false;
+        } else {
+          if (pickFilters.ram16 && !item.ram16) return false;
+          if (pickFilters.ips && !item.ips) return false;
+        }
+        return true;
+      }).sort((a, b) => b.scores[pri] - a.scores[pri]).slice(0, 3);
+
+      const container = document.getElementById("pickResults");
+      const empty = document.getElementById("pickEmpty");
+      if (!filtered.length) {
+        container.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+
+      container.innerHTML = filtered.map((item, idx) => `
+        <div class="rounded-2xl bg-white dark:bg-stone-900 border ${idx === 0 ? 'border-stone-900 dark:border-white' : 'border-stone-200 dark:border-stone-800'} p-5 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider ${idx === 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-stone-400'}">${idx === 0 ? '#1 Top Match' : '#' + (idx + 1) + ' Pick'}</span>
+              <span class="text-sm font-extrabold font-mono text-stone-900 dark:text-white">${fmtINR(item.price)}</span>
+            </div>
+            <h3 class="mt-2 text-base font-extrabold text-stone-900 dark:text-white">${item.name}</h3>
+            <p class="mt-1 text-xs font-mono text-stone-500">${item.specs}</p>
+
+            <div class="mt-4 space-y-2 text-xs">
+              <div class="p-2.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 text-stone-800 dark:text-stone-200">
+                <strong class="text-emerald-800 dark:text-emerald-400">Buy if:</strong> ${item.buyIf}
+              </div>
+              <div class="p-2.5 rounded-xl bg-stone-100/80 dark:bg-stone-800/60 text-stone-700 dark:text-stone-300">
+                <strong class="text-stone-900 dark:text-white">Skip if:</strong> ${item.skipIf}
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2 pt-2 border-t border-stone-100 dark:border-stone-800">
+            <a href="${amazonBuyUrl(item.name)}" target="_blank" rel="noopener noreferrer"
+              class="text-center py-2 rounded-xl bg-stone-900 hover:bg-stone-800 dark:bg-white dark:hover:bg-stone-200 text-white dark:text-stone-900 text-xs font-bold transition">
+              Check Amazon ↗
+            </a>
+            <a href="${flipkartBuyUrl(item.name)}" target="_blank" rel="noopener noreferrer"
+              class="text-center py-2 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-stone-800 dark:hover:bg-stone-700 text-stone-900 dark:text-white text-xs font-semibold transition">
+              Check Flipkart ↗
+            </a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".pick-type-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        pickType = btn.dataset.picktype;
+        pickBudget = "all";
+        pickFilters = { amoled: false, fastCharge: false, ram16: false, ips: false };
+        document.querySelectorAll(".pick-type-btn").forEach(b => {
+          const on = b === btn;
+          b.classList.toggle("tab-pill-active", on);
+          b.classList.toggle("text-stone-600", !on);
+          b.classList.toggle("dark:text-stone-300", !on);
+        });
+        renderPickerControls();
+        renderPickerResults();
+      });
+    });
+    pickPriorityEl.addEventListener("change", renderPickerResults);
+    document.getElementById("pickResetBtn").addEventListener("click", () => {
+      pickBudget = "all";
+      pickFilters = { amoled: false, fastCharge: false, ram16: false, ips: false };
+      renderPickerControls();
+      renderPickerResults();
+    });
+
+    // =========================================================================
+
+    // =========================================================================
+    // TOOL 5: CBSE CLASS 10 & 12 BOARD BOOK PICKER (2026-27 Board Exams)
+    // =========================================================================
+    const BOARD_BOOKS = [
+      // Class 10
+      { cls: "10", pub: "Oswaal", type: "sqp", name: "Oswaal CBSE 20 Combined Sample Papers Class 10 (2026–27)", price: 584, mrp: 649, subjects: "Science, Maths Standard, Social Science & English in 1 Book", buyIf: "You want all 4 core subjects in one affordable book without buying 4 separate books.", skipIf: "You want 15 full papers per individual subject.", query: "Oswaal CBSE 20 Combined Sample Question Papers Class 10 2027" },
+      { cls: "10", pub: "Oswaal", type: "sqp", name: "Oswaal CBSE 15 Sample Papers Class 10 Science (2026–27)", price: 449, mrp: 499, subjects: "Science · Based on CBSE SQP (21 Sep 2026)", buyIf: "You want deep Science practice with official marking-scheme steps & topper answers.", skipIf: "You already bought the 4-book bundle.", query: "Oswaal CBSE 15 Sample Question Papers Class 10 Science 2027" },
+      { cls: "10", pub: "Oswaal", type: "sqp", name: "Oswaal CBSE 15 Sample Papers Class 10 English (2026–27)", price: 386, mrp: 429, subjects: "English Language & Literature · 15 Full Papers", buyIf: "You want to practice unseen passages, grammar, and literature marking style.", skipIf: "You only need 4–5 practice papers (Combined book is enough).", query: "Oswaal CBSE 15 Sample Question Papers Class 10 English 2027" },
+      { cls: "10", pub: "Oswaal", type: "combo", name: "Oswaal CBSE 15 Sample Papers Set of 4 Books Class 10 (2026–27)", price: 1620, mrp: 1906, subjects: "English, Science, Social Science & Maths Standard (60 Papers Total)", buyIf: "You're targeting 95%+ and want 15 timed mock tests for every core subject.", skipIf: "Board exams are under 3 weeks away—get the 20 Combined book instead.", query: "Oswaal CBSE 15 Sample Question Papers Class 10 Set of 4 Books 2027" },
+      { cls: "10", pub: "Educart", type: "sqp", name: "Educart CBSE Combined Sample Papers Class 10 (2026–27)", price: 494, mrp: 549, subjects: "Science + Maths Standard + Social Science + English", buyIf: "You want the lowest-cost combined sample paper set synced to CBSE difficulty.", skipIf: "You need 10+ separate full papers for Maths or Science.", query: "Educart CBSE Combined Sample Papers Class 10 2027" },
+      { cls: "10", pub: "Educart", type: "combo", name: "Educart CBSE Class 10 Sample Papers 3-Book Bundle (2026–27)", price: 1144, mrp: 1347, subjects: "Science + Maths Standard + Social Science (with OMR sheets)", buyIf: "You want strict CBSE-level case-based questions and step-by-step solutions.", skipIf: "You also need English in the same bundle.", query: "Educart CBSE Class 10 Sample Papers Bundle Science Maths Social Science 2027" },
+      { cls: "10", pub: "Educart", type: "qb", name: "Educart CBSE Final Revision All Subjects Class 10 (2027)", price: 719, mrp: 899, subjects: "All Core Subjects · Last-Month Revision & Past Trends", buyIf: "Your syllabus isn't 100% done and you need fast chapter revision + key questions.", skipIf: "You only want timed 3-hour mock tests.", query: "Educart Class 10 Final Revision 2027 CBSE" },
+      { cls: "10", pub: "Educart", type: "qb", name: "Educart Class 10 One Shot Question Bank (Single Subject)", price: 314, mrp: 349, subjects: "Maths Standard / Social Science / English (2026–27)", buyIf: "You have one weak subject and want crisp chapter-wise practice under ₹350.", skipIf: "You already finished NCERT + Exemplar and only need mock papers.", query: "Educart Class 10 One Shot Question Bank 2027" },
+      { cls: "10", pub: "Arihant", type: "sqp", name: "Arihant i-Succeed 15 Sample Question Papers Class 10 (2026–27)", price: null, mrp: null, subjects: "Science / Maths Standard / Social Science · Rapid Revision Sheets", buyIf: "You want quick formula/revision sheets before each mock test at budget pricing.", skipIf: "You prefer Oswaal's detailed topper-answer layout.", query: "Arihant i-Succeed CBSE Class 10 Sample Question Papers 2027" },
+      // Class 12
+      { cls: "12", pub: "Oswaal", type: "combo", name: "Oswaal CBSE 15 Sample Papers Class 12 PCM Set of 4 (2026–27)", price: 1612, mrp: 1896, subjects: "English, Physics, Chemistry & Mathematics (Based on 21 Sep 2026 SQP)", buyIf: "You're a Class 12 PCM student aiming for 95%+ with full marking-scheme steps.", skipIf: "You're focusing mainly on JEE Mains and only need 1–2 subjects.", query: "Oswaal CBSE 15 Sample Question Papers Class 12 PCM Set of 4 2027" },
+      { cls: "12", pub: "Oswaal", type: "combo", name: "Oswaal CBSE 15 Sample Papers Class 12 Commerce Set of 4 (2026–27)", price: 1527, mrp: 1796, subjects: "English, Accountancy, Business Studies & Economics (2026–27)", buyIf: "You want full ledger/case-study marking scheme practice across all 4 Commerce subjects.", skipIf: "You only need Accountancy or Economics individually.", query: "Oswaal CBSE 15 Sample Question Papers Class 12 Commerce Set of 4 2027" },
+      { cls: "12", pub: "Educart", type: "sqp", name: "Educart CBSE Class 12 Sample Papers 2026–27 (PCM / PCB / Commerce)", price: null, mrp: null, subjects: "Physics, Chemistry, Maths, Biology, Accountancy & Economics", buyIf: "You want realistic CBSE competency & assertion-reason questions with clear steps.", skipIf: "You prefer mind-map heavy layouts (Oswaal does mind maps better).", query: "Educart CBSE Class 12 Sample Papers 2027" },
+      { cls: "12", pub: "Arihant", type: "sqp", name: "Arihant i-Succeed 15 Sample Papers Class 12 (2026–27)", price: null, mrp: null, subjects: "PCM / PCB / Commerce · Includes Rapid Revision Sheets", buyIf: "You want clean 3-stage mock papers (Easy → Medium → Board level) + quick sheets.", skipIf: "You already own Oswaal or Educart for the same subjects.", query: "Arihant i-Succeed CBSE Class 12 Sample Question Papers 2027" }
+    ];
+
+    let bookClass = "10";
+    let bookPub = "All";
+    const bookTypeEl = document.getElementById("bookTypeSelect");
+
+    function renderBooks() {
+      const bType = bookTypeEl.value;
+      const list = BOARD_BOOKS.filter(b => {
+        if (b.cls !== bookClass) return false;
+        if (bookPub !== "All" && b.pub !== bookPub) return false;
+        if (bType !== "all" && b.type !== bType) return false;
+        return true;
+      });
+
+      const grid = document.getElementById("bookGrid");
+      const empty = document.getElementById("bookEmpty");
+      if (!list.length) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+
+      const pubBadge = {
+        Oswaal: "bg-blue-50 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300",
+        Educart: "bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300",
+        Arihant: "bg-amber-50 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
+      };
+
+      grid.innerHTML = list.map(b => `
+        <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${pubBadge[b.pub]}">${b.pub}</span>
+              <span class="text-sm font-extrabold font-mono text-stone-900 dark:text-white">${b.price ? fmtINR(b.price) : 'Live Price'}${b.mrp ? ` <span class="text-[11px] font-normal line-through text-stone-400">${fmtINR(b.mrp)}</span>` : ''}</span>
+            </div>
+            <h3 class="mt-2.5 text-sm font-extrabold text-stone-900 dark:text-white leading-snug">${b.name}</h3>
+            <p class="mt-1 text-xs font-mono text-stone-500">${b.subjects}</p>
+            <div class="mt-3.5 space-y-2 text-xs">
+              <div class="p-2.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 text-stone-800 dark:text-stone-200">
+                <strong class="text-emerald-800 dark:text-emerald-400">Buy if:</strong> ${b.buyIf}
+              </div>
+              <div class="p-2.5 rounded-xl bg-stone-100/80 dark:bg-stone-800/60 text-stone-700 dark:text-stone-300">
+                <strong class="text-stone-900 dark:text-white">Skip if:</strong> ${b.skipIf}
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-2 border-t border-stone-100 dark:border-stone-800">
+            <a href="${amazonBuyUrl(b.query)}" target="_blank" rel="noopener noreferrer"
+              class="text-center py-2 rounded-xl bg-stone-900 hover:bg-stone-800 dark:bg-white dark:hover:bg-stone-200 text-white dark:text-stone-900 text-xs font-bold transition">
+              Check Amazon ↗
+            </a>
+            <a href="${flipkartBuyUrl(b.query)}" target="_blank" rel="noopener noreferrer"
+              class="text-center py-2 rounded-xl bg-stone-100 hover:bg-stone-200 dark:bg-stone-800 dark:hover:bg-stone-700 text-stone-900 dark:text-white text-xs font-semibold transition">
+              Check Flipkart ↗
+            </a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".book-class-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        bookClass = btn.dataset.bclass;
+        document.querySelectorAll(".book-class-btn").forEach(b => {
+          const on = b === btn;
+          b.classList.toggle("tab-pill-active", on);
+          b.classList.toggle("text-stone-600", !on);
+          b.classList.toggle("dark:text-stone-300", !on);
+        });
+        renderBooks();
+      });
+    });
+    document.querySelectorAll(".book-pub-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        bookPub = btn.dataset.bpub;
+        document.querySelectorAll(".book-pub-btn").forEach(b => b.classList.toggle("tab-pill-active", b === btn));
+        renderBooks();
+      });
+    });
+    bookTypeEl.addEventListener("change", renderBooks);
+    document.getElementById("bookResetBtn").addEventListener("click", () => {
+      bookPub = "All";
+      document.querySelectorAll(".book-pub-btn").forEach(b => b.classList.toggle("tab-pill-active", b.dataset.bpub === "All"));
+      bookTypeEl.value = "all";
+      renderBooks();
+    });
+
+    const customBookClassEl = document.getElementById("customBookClass");
+    const customBookSubjectEl = document.getElementById("customBookSubject");
+    const customBookPubEl = document.getElementById("customBookPub");
+    const customBookLinkEl = document.getElementById("customBookLink");
+    function updateCustomBookLink() {
+      const q = `${customBookPubEl.value} CBSE ${customBookClassEl.value} ${customBookSubjectEl.value} Sample Question Papers 2027`;
+      customBookLinkEl.href = amazonBuyUrl(q);
+    }
+    [customBookClassEl, customBookSubjectEl, customBookPubEl].forEach(el => el.addEventListener("change", updateCustomBookLink));
+
+    // =========================================================================
+    // TOOL 6: MY PICKS (CURATED AMAZON.IN ITEMS — EASY TO ADD MORE ANYTIME)
+    // =========================================================================
+    const CURATED_PICKS = [
+      {
+        id: "oswaal-10-sci",
+        title: "Oswaal CBSE Class 10 Science 15 Sample Question Papers (2026–27)",
+        category: "Study & Books",
+        badge: "Class 10 Pick",
+        why: "Strictly aligned to the latest CBSE marking scheme with mind maps, crisp revision notes, and solved exam-level papers.",
+        query: "Oswaal CBSE 15 Sample Question Papers Class 10 Science 2027"
+      },
+      {
+        id: "oswaal-10-sst",
+        title: "Oswaal CBSE Class 10 Social Science 15 Sample Question Papers (2026–27)",
+        category: "Study & Books",
+        badge: "Class 10 Pick",
+        why: "Covers History, Geography, Civics, and Economics map-work & competency questions for high-scoring board prep.",
+        query: "Oswaal CBSE 15 Sample Question Papers Class 10 Social Science 2027"
+      }
+    ];
+
+    const PICKS_CATEGORIES = ["All", "Study & Books", "Tech & Gadgets", "Desk Setup", "Everyday Value"];
+    let activePicksCategory = "All";
+    let picksSearchQuery = "";
+
+    function amazonItemUrl(item) {
+      if (item.asin) {
+        return "https://www.amazon.in/dp/" + encodeURIComponent(item.asin) + "?tag=" + encodeURIComponent(AMAZON_AFFILIATE_TAG);
+      }
+      return amazonBuyUrl(item.query || item.title);
+    }
+
+    function renderPicksCategories() {
+      const bar = document.getElementById("picksCategoryBar");
+      if (!bar) return;
+      bar.innerHTML = PICKS_CATEGORIES.map(cat => {
+        const count = cat === "All" ? CURATED_PICKS.length : CURATED_PICKS.filter(i => i.category === cat).length;
+        const on = cat === activePicksCategory;
+        return `<button type="button" data-pick-cat="${cat}" class="pick-cat-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition border ${
+          on
+            ? "bg-stone-900 dark:bg-white text-white dark:text-stone-900 border-stone-900 dark:border-white"
+            : "bg-white dark:bg-stone-900 text-stone-600 dark:text-stone-300 border-stone-200 dark:border-stone-800 hover:border-stone-400"
+        }">${cat} (${count})</button>`;
+      }).join("");
+      bar.querySelectorAll(".pick-cat-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activePicksCategory = btn.dataset.pickCat;
+          renderPicksCategories();
+          renderCuratedPicks();
+        });
+      });
+    }
+
+    function renderCuratedPicks() {
+      const grid = document.getElementById("picksGrid");
+      const empty = document.getElementById("picksEmpty");
+      if (!grid || !empty) return;
+      const q = picksSearchQuery.trim().toLowerCase();
+      const items = CURATED_PICKS.filter(item => {
+        const matchCat = activePicksCategory === "All" || item.category === activePicksCategory;
+        const matchQ = !q || item.title.toLowerCase().includes(q) || item.why.toLowerCase().includes(q) || item.category.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      if (!items.length) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+      grid.innerHTML = items.map(item => `
+        <article class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 flex flex-col justify-between gap-4 shadow-xs hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300">${item.badge || item.category}</span>
+              <span class="text-[11px] font-medium text-stone-400">${item.category}</span>
+            </div>
+            <h3 class="text-sm font-extrabold text-stone-900 dark:text-white leading-snug">${item.title}</h3>
+            <p class="text-xs text-stone-600 dark:text-stone-400 mt-2 leading-relaxed">${item.why}</p>
+          </div>
+          <a href="${amazonItemUrl(item)}" target="_blank" rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 text-xs font-extrabold transition">
+            Check Latest Price on Amazon.in ↗
+          </a>
+        </article>
+      `).join("");
+    }
+
+    const picksSearchEl = document.getElementById("picksSearchInput");
+    if (picksSearchEl) {
+      picksSearchEl.addEventListener("input", (e) => {
+        picksSearchQuery = e.target.value;
+        renderCuratedPicks();
+      });
+    }
+    const picksResetEl = document.getElementById("picksResetBtn");
+    if (picksResetEl) {
+      picksResetEl.addEventListener("click", () => {
+        activePicksCategory = "All";
+        picksSearchQuery = "";
+        if (picksSearchEl) picksSearchEl.value = "";
+        renderPicksCategories();
+        renderCuratedPicks();
+      });
+    }
+    const anyAmazonQueryEl = document.getElementById("anyAmazonQuery");
+    const anyAmazonBtnEl = document.getElementById("anyAmazonBtn");
+    if (anyAmazonQueryEl && anyAmazonBtnEl) {
+      const syncAnyAmazon = () => {
+        const val = anyAmazonQueryEl.value.trim();
+        anyAmazonBtnEl.href = amazonBuyUrl(val || "best sellers india");
+      };
+      anyAmazonQueryEl.addEventListener("input", syncAnyAmazon);
+      anyAmazonQueryEl.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          syncAnyAmazon();
+          window.open(anyAmazonBtnEl.href, "_blank", "noopener,noreferrer");
+        }
+      });
+    }
+
+    // INIT ALL TOOLS
+    // =========================================================================
+    appReady = true;
+    renderSimPlans();
+    populateEvSelectors();
+    renderPickerControls();
+    renderPickerResults();
+    const initialHash = (window.location.hash || "#emi").replace("#", "");
+    switchTool(TOOLS.includes(initialHash) ? initialHash : "emi", false);
+  </script>
+  <!-- Cuelinks Auto-Monetization Script (Channel ID: 345077) -->
+  <script type="text/javascript">
+    var cId = '345077';
+    (function(d, t) {
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.async = true;
+      s.src = (document.location.protocol == 'https:' ? 'https://cdn0.cuelinks.com/js/' : 'http://cdn0.cuelinks.com/js/') + 'cuelinksv2.js';
+      document.getElementsByTagName('body')[0].appendChild(s);
+    }());
+  </script>
+</body>
+</html>

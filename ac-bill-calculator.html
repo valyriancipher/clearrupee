@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="cuelinks-verification" content="VERIFY-CL-ZBAU6ZW0" />
+  <meta name="google-adsense-account" content="ca-pub-1055293481037434" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1055293481037434" crossorigin="anonymous"></script>
+  <meta name="google-site-verification" content="jSpoZsUI3db75m3_UI6K9WshAxmVWZg5zfSP84xsdng" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] } } } };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .studio-nav { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    input[type="range"] { accent-color: #047857; }
+  </style>
+  <title>AC Electricity Bill Calculator India — 3-Star vs 5-Star Payback | ClearRupee</title>
+  <meta name="description" content="Calculate 1 Ton, 1.5 Ton, or 2 Ton Inverter AC monthly electricity bill in India and find exact payback months for 5-Star vs 3-Star AC at your state tariff." />
+  <link rel="canonical" href="https://valyriancipher.github.io/clearrupee/ac-bill-calculator.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ClearRupee AC Electricity Bill & 3-Star vs 5-Star Payback Calculator",
+    "url": "https://valyriancipher.github.io/clearrupee/ac-bill-calculator.html",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "description": "Free Indian AC electricity bill calculator comparing 3-Star vs 5-Star inverter AC monthly power cost and payback period."
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+</head>
+<body class="bg-[#FAFAF9] text-stone-900 dark:bg-[#111110] dark:text-stone-100 antialiased min-h-screen flex flex-col">
+  <header class="sticky top-0 z-40 studio-nav bg-[#FAFAF9]/92 dark:bg-[#111110]/92 border-b border-stone-200 dark:border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-2.5 font-extrabold tracking-tight text-stone-900 dark:text-white shrink-0">
+        <svg class="w-7 h-7 shrink-0 drop-shadow-[0_2px_8px_rgba(30,215,96,0.45)]" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="vcCRG" cx="35%" cy="30%" r="72%"><stop offset="0%" stop-color="#61f585"/><stop offset="100%" stop-color="#14b852"/></radialGradient></defs><circle cx="32" cy="32" r="30" fill="url(#vcCRG)"/><path d="M21 25L32 42L43 25" fill="none" stroke="#051a0d" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="21" r="3.2" fill="#051a0d"/></svg>
+        <span class="text-sm sm:text-base">ClearRupee</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-1.5 text-xs font-semibold" aria-label="Calculators">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">All Tools</a>
+        <a href="ac-bill-calculator.html" class="px-3 py-1.5 rounded-lg bg-stone-900 text-white dark:bg-white dark:text-stone-900 font-bold">AC Bill &amp; 5-Star</a>
+        <a href="gold-bill-calculator.html" class="px-3 py-1.5 rounded-lg text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">Gold GST Bill</a>
+        <a href="salary-calculator.html" class="px-3 py-1.5 rounded-lg text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">In-Hand Salary</a>
+        <a href="https://valyriancipher.github.io/calc/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-stone-700 dark:text-stone-200 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">Calculator ↗</a>
+        <a href="https://valyriancipher.github.io/picks/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 transition">ValyrianPicks ↗</a>
+      </nav>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://www.buymeacoffee.com/valyriancipher" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-400 hover:bg-amber-300 text-stone-950 transition">Buy Me a Coffee</a>
+        <button id="themeToggle" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-stone-200/75 hover:bg-stone-200 dark:bg-stone-800 dark:hover:bg-stone-700 text-stone-800 dark:text-stone-200 transition">Dark</button>
+      </div>
+    </div>
+    <div class="md:hidden border-t border-stone-200 dark:border-stone-800 px-3 py-2 flex items-center gap-1.5 overflow-x-auto text-xs font-semibold">
+      <a href="index.html" class="shrink-0 px-3 py-1.5 rounded-lg text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">All Tools</a>
+      <a href="ac-bill-calculator.html" class="shrink-0 px-3 py-1.5 rounded-lg bg-stone-900 text-white dark:bg-white dark:text-stone-900 font-bold">AC Bill</a>
+      <a href="gold-bill-calculator.html" class="shrink-0 px-3 py-1.5 rounded-lg text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">Gold GST</a>
+      <a href="salary-calculator.html" class="shrink-0 px-3 py-1.5 rounded-lg text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition">In-Hand Salary</a>
+    </div>
+  </header>
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8">
+    <div class="pb-6 mb-7 border-b border-stone-200 dark:border-stone-800">
+      <p class="text-[11px] font-mono uppercase tracking-wider text-emerald-700 dark:text-emerald-400 font-semibold">ClearRupee · Appliance Truth Finder (India 2026)</p>
+      <h1 class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight">AC Electricity Bill &amp; 3-Star vs 5-Star Payback Calculator</h1>
+      <p class="mt-2 text-sm text-stone-600 dark:text-stone-400 max-w-2xl">See your real monthly electricity bill for a 1 Ton, 1.5 Ton, or 2 Ton Inverter AC and check whether paying ₹6,000–₹10,000 extra for a 5-Star model actually pays back in your city.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <!-- Inputs -->
+      <section class="lg:col-span-5 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5 space-y-5">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-stone-500 mb-2">AC Tonnage Preset</label>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" data-ton="1.0" data-kw3="0.72" data-kw5="0.54" data-p3="28990" data-p5="34990" class="ton-btn px-3 py-2 rounded-xl text-xs font-bold border border-stone-200 dark:border-stone-700 hover:border-emerald-600">1.0 Ton</button>
+            <button type="button" data-ton="1.5" data-kw3="1.05" data-kw5="0.78" data-p3="34990" data-p5="42990" class="ton-btn px-3 py-2 rounded-xl text-xs font-bold border-2 border-emerald-600 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300">1.5 Ton</button>
+            <button type="button" data-ton="2.0" data-kw3="1.40" data-kw5="1.05" data-p3="45990" data-p5="54990" class="ton-btn px-3 py-2 rounded-xl text-xs font-bold border border-stone-200 dark:border-stone-700 hover:border-emerald-600">2.0 Ton</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs font-semibold mb-1.5">
+            <label for="acHours">Daily Usage (Hours / Day)</label>
+            <span id="acHoursVal" class="font-bold text-emerald-700 dark:text-emerald-400">8 hrs/day</span>
+          </div>
+          <input id="acHours" type="range" min="1" max="20" step="1" value="8" class="w-full" />
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs font-semibold mb-1.5">
+            <label for="acMonths">AC Months per Year</label>
+            <span id="acMonthsVal" class="font-bold text-emerald-700 dark:text-emerald-400">7 months/yr</span>
+          </div>
+          <input id="acMonths" type="range" min="2" max="12" step="1" value="7" class="w-full" />
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs font-semibold mb-1.5">
+            <label for="acRate">Electricity Tariff (₹ / Unit kWh)</label>
+            <span id="acRateVal" class="font-bold text-emerald-700 dark:text-emerald-400">₹8.00 / unit</span>
+          </div>
+          <input id="acRate" type="range" min="4" max="14" step="0.5" value="8" class="w-full" />
+          <div class="flex flex-wrap gap-1.5 mt-2">
+            <button type="button" data-rate="6.5" class="rate-chip px-2 py-1 rounded-md text-[11px] bg-stone-100 dark:bg-stone-800 hover:bg-stone-200">UPPCL ₹6.5</button>
+            <button type="button" data-rate="8" class="rate-chip px-2 py-1 rounded-md text-[11px] bg-stone-100 dark:bg-stone-800 hover:bg-stone-200">Delhi ₹8</button>
+            <button type="button" data-rate="8.5" class="rate-chip px-2 py-1 rounded-md text-[11px] bg-stone-100 dark:bg-stone-800 hover:bg-stone-200">BESCOM ₹8.5</button>
+            <button type="button" data-rate="10.5" class="rate-chip px-2 py-1 rounded-md text-[11px] bg-stone-100 dark:bg-stone-800 hover:bg-stone-200">MSEDCL ₹10.5</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="price3" class="block text-xs font-semibold mb-1">3-Star AC Price (₹)</label>
+            <input id="price3" type="number" min="15000" max="150000" step="500" value="34990" class="w-full px-3 py-2 rounded-xl text-sm bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-700" />
+          </div>
+          <div>
+            <label for="price5" class="block text-xs font-semibold mb-1">5-Star AC Price (₹)</label>
+            <input id="price5" type="number" min="15000" max="150000" step="500" value="42990" class="w-full px-3 py-2 rounded-xl text-sm bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-700" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="kw3" class="block text-xs font-semibold mb-1">3-Star Avg Draw (kWh/hr)</label>
+            <input id="kw3" type="number" min="0.3" max="3.0" step="0.05" value="1.05" class="w-full px-3 py-2 rounded-xl text-sm bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-700" />
+          </div>
+          <div>
+            <label for="kw5" class="block text-xs font-semibold mb-1">5-Star Avg Draw (kWh/hr)</label>
+            <input id="kw5" type="number" min="0.2" max="2.5" step="0.05" value="0.78" class="w-full px-3 py-2 rounded-xl text-sm bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-700" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section class="lg:col-span-7 space-y-5">
+        <div id="acVerdictBox" class="rounded-2xl p-5 border border-emerald-200 dark:border-emerald-900 bg-emerald-50/70 dark:bg-emerald-950/30">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">ClearRupee Verdict</p>
+          <h2 id="acVerdictTitle" class="mt-1 text-xl font-extrabold text-stone-900 dark:text-white">5-Star Inverter AC pays for itself in 2.2 years</h2>
+          <p id="acVerdictDesc" class="mt-1 text-xs sm:text-sm text-stone-700 dark:text-stone-300">You save ₹3,629 every year in electricity bills—making the 5-Star model the clear winner over 5 years.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-stone-500">3-Star Inverter AC</span>
+            <p id="bill3Month" class="mt-2 text-2xl font-extrabold">₹2,016 <span class="text-xs font-medium text-stone-500">/month</span></p>
+            <p id="bill3Year" class="mt-1 text-xs text-stone-500">₹14,112 / year · 252 units/mo</p>
+          </div>
+          <div class="rounded-2xl bg-white dark:bg-stone-900 border-2 border-emerald-600 p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">5-Star Inverter AC</span>
+            <p id="bill5Month" class="mt-2 text-2xl font-extrabold text-emerald-700 dark:text-emerald-400">₹1,498 <span class="text-xs font-medium text-stone-500">/month</span></p>
+            <p id="bill5Year" class="mt-1 text-xs text-stone-500">₹10,483 / year · 187 units/mo</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3">
+          <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4">
+            <p class="text-[11px] font-semibold text-stone-500">Upfront Extra</p>
+            <p id="extraCost" class="mt-1 text-lg font-extrabold">₹8,000</p>
+          </div>
+          <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4">
+            <p class="text-[11px] font-semibold text-stone-500">Payback Time</p>
+            <p id="paybackTime" class="mt-1 text-lg font-extrabold text-emerald-700 dark:text-emerald-400">2.2 yrs</p>
+          </div>
+          <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-4">
+            <p class="text-[11px] font-semibold text-stone-500">5-Yr Net Saving</p>
+            <p id="fiveYrNet" class="mt-1 text-lg font-extrabold">+₹10,144</p>
+          </div>
+        </div>
+
+        <!-- Contextual Affiliate Deals -->
+        <div class="rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-5">
+          <h3 class="text-sm font-extrabold mb-3">Compare Live Inverter AC &amp; Cooling Prices</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-bold">
+            <a href="https://www.amazon.in/s?k=1.5+ton+5+star+inverter+split+ac&tag=clearrupee-21" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-stone-900 text-white dark:bg-white dark:text-stone-900 text-center hover:opacity-90">1.5T 5-Star ACs on Amazon ↗</a>
+            <a href="https://www.tatacliq.com/search/?searchCategory=all&text=1.5+ton+inverter+ac" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-[#DA1C5C] text-white text-center hover:opacity-90">Inverter ACs on Tata CLiQ ↗</a>
+            <a href="https://www.dyson.in/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl border border-stone-300 dark:border-stone-700 text-center hover:border-stone-500">Dyson Air Purifiers &amp; Fans ↗</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <article class="mt-10 rounded-2xl bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 p-6 space-y-3 text-sm text-stone-600 dark:text-stone-300">
+      <h2 class="text-lg font-extrabold text-stone-900 dark:text-white">How AC Electricity Consumption Works in India</h2>
+      <p>An inverter AC does not draw its peak rated wattage continuously—once your room reaches 24°C–26°C, the variable-speed compressor slows down. Typical real-world duty-cycle averages for a 1.5 Ton inverter split AC at 24°C–25°C are around <strong>1.05 units/hour (3-Star)</strong> and <strong>0.78 units/hour (5-Star)</strong>, though extreme 45°C afternoons or poor room insulation will push consumption higher.</p>
+      <p><strong>Rule of thumb:</strong> If you run your AC more than 6–7 hours a day for 6+ months a year (or live in a high-tariff state like Maharashtra), a 5-Star inverter AC usually pays back its extra upfront cost in 2–3 summers. For a guest room used 2–3 hours a day, a 3-Star model is often more economical.</p>
+    </article>
+  </main>
+  <footer class="mt-12 border-t border-stone-200 dark:border-stone-800 py-8 text-xs text-stone-500 dark:text-stone-400">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <p class="font-bold text-stone-800 dark:text-stone-200">ClearRupee — Honest India Money &amp; Tech Calculators</p>
+        <p class="mt-1">Affiliate Disclosure: ClearRupee participates in Amazon Associates India (tag: clearrupee-21) and Cuelinks partner brand programs. Links to Amazon.in and partner stores may earn a small commission at zero extra cost to you.</p>
+      </div>
+      <div class="flex flex-wrap gap-3 shrink-0 font-medium">
+        <a href="index.html" class="hover:underline">Home</a>
+        <a href="ac-bill-calculator.html" class="hover:underline">AC Bill</a>
+        <a href="gold-bill-calculator.html" class="hover:underline">Gold GST</a>
+        <a href="salary-calculator.html" class="hover:underline">Salary</a>
+        <a href="about.html" class="hover:underline">About</a>
+        <a href="privacy.html" class="hover:underline">Privacy</a>
+        <a href="contact.html" class="hover:underline">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function() {
+      const btn = document.getElementById('themeToggle');
+      function sync() {
+        const isDark = document.documentElement.classList.contains('dark');
+        if (btn) btn.textContent = isDark ? 'Light' : 'Dark';
+      }
+      try {
+        if (localStorage.getItem('clearrupee_theme') === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+      sync();
+      if (btn) btn.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('clearrupee_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+        sync();
+      });
+    })();
+  </script>
+  <!-- Cuelinks Auto-Monetization Script (ClearRupee Channel ID: 345077) -->
+  <script type="text/javascript">
+    var cId = '345077';
+    (function(d, t) {
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.async = true;
+      s.src = (document.location.protocol == 'https:' ? 'https://cdn0.cuelinks.com/js/' : 'http://cdn0.cuelinks.com/js/') + 'cuelinksv2.js';
+      document.getElementsByTagName('body')[0].appendChild(s);
+    }());
+  </script>
+  <script>
+    const fmt = n => '₹' + Math.round(n).toLocaleString('en-IN');
+    function calcAC() {
+      const hrs = parseFloat(document.getElementById('acHours').value) || 8;
+      const months = parseFloat(document.getElementById('acMonths').value) || 7;
+      const rate = parseFloat(document.getElementById('acRate').value) || 8;
+      const p3 = parseFloat(document.getElementById('price3').value) || 34990;
+      const p5 = parseFloat(document.getElementById('price5').value) || 42990;
+      const kw3 = parseFloat(document.getElementById('kw3').value) || 1.05;
+      const kw5 = parseFloat(document.getElementById('kw5').value) || 0.78;
+
+      document.getElementById('acHoursVal').textContent = hrs + ' hrs/day';
+      document.getElementById('acMonthsVal').textContent = months + ' months/yr';
+      document.getElementById('acRateVal').textContent = '₹' + rate.toFixed(2) + ' / unit';
+
+      const u3Mo = kw3 * hrs * 30;
+      const u5Mo = kw5 * hrs * 30;
+      const b3Mo = u3Mo * rate;
+      const b5Mo = u5Mo * rate;
+      const b3Yr = b3Mo * months;
+      const b5Yr = b5Mo * months;
+      const annualSave = b3Yr - b5Yr;
+      const extra = Math.max(0, p5 - p3);
+      const fiveYrNet = (annualSave * 5) - extra;
+
+      document.getElementById('bill3Month').innerHTML = fmt(b3Mo) + ' <span class="text-xs font-medium text-stone-500">/month</span>';
+      document.getElementById('bill3Year').textContent = fmt(b3Yr) + ' / year · ' + Math.round(u3Mo) + ' units/mo';
+      document.getElementById('bill5Month').innerHTML = fmt(b5Mo) + ' <span class="text-xs font-medium text-stone-500">/month</span>';
+      document.getElementById('bill5Year').textContent = fmt(b5Yr) + ' / year · ' + Math.round(u5Mo) + ' units/mo';
+      document.getElementById('extraCost').textContent = fmt(extra);
+      document.getElementById('fiveYrNet').textContent = (fiveYrNet >= 0 ? '+' : '-') + fmt(Math.abs(fiveYrNet));
+
+      if (annualSave <= 0) {
+        document.getElementById('paybackTime').textContent = 'N/A';
+        document.getElementById('acVerdictTitle').textContent = '3-Star AC is cheaper overall';
+        document.getElementById('acVerdictDesc').textContent = 'With your entered kWh settings, the 5-Star model does not save electricity.';
+      } else {
+        const yrs = extra / annualSave;
+        const activeMonths = (extra / (b3Mo - b5Mo));
+        document.getElementById('paybackTime').textContent = yrs.toFixed(1) + ' yrs';
+        if (yrs <= 3.5) {
+          document.getElementById('acVerdictTitle').textContent = 'Buy 5-Star — pays back in ' + yrs.toFixed(1) + ' years (' + Math.ceil(activeMonths) + ' AC months)';
+          document.getElementById('acVerdictDesc').textContent = 'You save ' + fmt(annualSave) + '/year on electricity, netting +' + fmt(fiveYrNet) + ' over 5 years.';
+        } else {
+          document.getElementById('acVerdictTitle').textContent = '3-Star is smarter for light usage (' + yrs.toFixed(1) + ' yrs payback)';
+          document.getElementById('acVerdictDesc').textContent = 'At ' + hrs + ' hrs/day, you only save ' + fmt(annualSave) + '/year—it takes too long to recover the ' + fmt(extra) + ' price gap.';
+        }
+      }
+    }
+
+    document.querySelectorAll('.ton-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.ton-btn').forEach(b => {
+          b.className = 'ton-btn px-3 py-2 rounded-xl text-xs font-bold border border-stone-200 dark:border-stone-700 hover:border-emerald-600';
+        });
+        btn.className = 'ton-btn px-3 py-2 rounded-xl text-xs font-bold border-2 border-emerald-600 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300';
+        document.getElementById('kw3').value = btn.dataset.kw3;
+        document.getElementById('kw5').value = btn.dataset.kw5;
+        document.getElementById('price3').value = btn.dataset.p3;
+        document.getElementById('price5').value = btn.dataset.p5;
+        calcAC();
+      });
+    });
+    document.querySelectorAll('.rate-chip').forEach(c => {
+      c.addEventListener('click', () => { document.getElementById('acRate').value = c.dataset.rate; calcAC(); });
+    });
+    ['acHours','acMonths','acRate','price3','price5','kw3','kw5'].forEach(id => {
+      document.getElementById(id).addEventListener('input', calcAC);
+    });
+    calcAC();
+  </script>
+</body>
+</html>

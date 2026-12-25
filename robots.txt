@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://valyriancipher.github.io/clearrupee/sitemap.xml
